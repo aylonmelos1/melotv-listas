@@ -262387,7 +262387,7 @@
  },
  {
   "num": 29155,
-  "nome": "a Amizade… 4K [HDR]\" tvg-logo=\"https://image.tmdb.org/t/p/w600_and_h900_bestv2/r8B4RQr40OlimrJa3Bt04asBRFI.jpg\" group-title=\"FILMES | 4K UHD\",Ah, a Amizade… 4K [HDR]",
+  "nome": "a Amizade… 4K [HDR]",
   "sigla": "AKH",
   "cor": "#3a4c02",
   "cat": "Filmes",
@@ -262396,7 +262396,7 @@
  },
  {
   "num": 29156,
-  "nome": "A CACA COMECOU! [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/8562b8a043c7c6e2580305b03d00f89b.jpg\" group-title=\"FILMES | Dramas Curtos\",PAPAI BILIONARIO, A CACA COMECOU! [L]",
+  "nome": "A CACA COMECOU! [L]",
   "sigla": "CCL",
   "cor": "#7d1e5a",
   "cat": "Filmes",
@@ -262405,7 +262405,7 @@
  },
  {
   "num": 29157,
-  "nome": "A CONCUBINA SE CASOU DE NOVO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/0e305920e1d854f21ffa6c55ff91810c.jpg\" group-title=\"FILMES | Dramas Curtos\",MEU SENHOR, A CONCUBINA SE CASOU DE NOVO [L]",
+  "nome": "A CONCUBINA SE CASOU DE NOVO [L]",
   "sigla": "CSC",
   "cor": "#546b49",
   "cat": "Filmes",
@@ -262414,8 +262414,8 @@
  },
  {
   "num": 29158,
-  "nome": "A HERDEIRA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/1dba92b38ede3f864e104e520f062216.JPG\" group-title=\"FILMES | Dramas Curtos\",MINHA POBRE EX, A HERDEIRA [L]",
-  "sigla": "HLT",
+  "nome": "A HERDEIRA [L]",
+  "sigla": "AHE",
   "cor": "#3b377e",
   "cat": "Filmes",
   "qual": "",
@@ -262423,7 +262423,7 @@
  },
  {
   "num": 29159,
-  "nome": "a Rinoceronte 4K [HDR]\" tvg-logo=\"https://image.tmdb.org/t/p/w600_and_h900_bestv2/7QjwzyFGW60xA4H6lFvIx6AE9uV.jpg\" group-title=\"FILMES | 4K UHD\",Lulu, a Rinoceronte 4K [HDR]",
+  "nome": "a Rinoceronte 4K [HDR]",
   "sigla": "RKH",
   "cor": "#277626",
   "cat": "Filmes",
@@ -262432,7 +262432,7 @@
  },
  {
   "num": 29160,
-  "nome": "A SENHORA ESTA BRAVA NOVAMENTE [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/cad4821aacb1c0869f15204a41609d20.jpg\" group-title=\"FILMES | Dramas Curtos\",SENHOR, A SENHORA ESTA BRAVA NOVAMENTE [L]",
+  "nome": "A SENHORA ESTA BRAVA NOVAMENTE [L]",
   "sigla": "SEB",
   "cor": "#6d1008",
   "cat": "Filmes",
@@ -262441,8 +262441,8 @@
  },
  {
   "num": 29161,
-  "nome": "a Toupeira, a Raposa e o Cavalo 4K [HDR]\" tvg-logo=\"https://image.tmdb.org/t/p/w600_and_h900_bestv2/sKVAg5TjRSU7CEDIIlvrJjyYfHY.jpg\" group-title=\"FILMES | 4K UHD\",O Menino, a Toupeira, a Raposa e o Cavalo 4K [HDR]",
-  "sigla": "TRE",
+  "nome": "a Raposa e o Cavalo 4K [HDR]",
+  "sigla": "REC",
   "cor": "#0f1e44",
   "cat": "Filmes",
   "qual": "HD",
@@ -262450,8 +262450,8 @@
  },
  {
   "num": 29162,
-  "nome": "ALFA - DONT FORGET ME AGAIN, ALPHA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/7be485db86426bd21f57bfcdc054c8c4.jpg\" group-title=\"FILMES | Dramas Curtos\",NAO ME ESQUECA DE NOVO, ALFA - DONT FORGET ME AGAIN, ALPHA [L]",
-  "sigla": "ADF",
+  "nome": "ALPHA [L]",
+  "sigla": "ALP",
   "cor": "#3a4d0e",
   "cat": "Filmes",
   "qual": "",
@@ -262459,7 +262459,7 @@
  },
  {
   "num": 29163,
-  "nome": "AMOR A CINZA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/1a74d1ebde95d82ed3b54851b06a4a5b.jpg\" group-title=\"FILMES | Dramas Curtos\",GRISALHA A VISTOSA, AMOR A CINZA [L]",
+  "nome": "AMOR A CINZA [L]",
   "sigla": "ACL",
   "cor": "#696c02",
   "cat": "Filmes",
@@ -262468,7 +262468,7 @@
  },
  {
   "num": 29164,
-  "nome": "AMOR E BILHOES [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/74c681c3573fc72078e864ca19644078.jpg\" group-title=\"FILMES | Dramas Curtos\",SEPARACAO, AMOR E BILHOES [L]",
+  "nome": "AMOR E BILHOES [L]",
   "sigla": "AEB",
   "cor": "#570146",
   "cat": "Filmes",
@@ -262477,7 +262477,7 @@
  },
  {
   "num": 29165,
-  "nome": "AMOR INABALAVEL [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/ee9a7134fc79fa09460d8a1fae04c17f.jpg\" group-title=\"FILMES | Dramas Curtos\",HERDEIRA ROUBADA, AMOR INABALAVEL [L]",
+  "nome": "AMOR INABALAVEL [L]",
   "sigla": "AIL",
   "cor": "#4c6646",
   "cat": "Filmes",
@@ -262486,7 +262486,7 @@
  },
  {
   "num": 29166,
-  "nome": "AMOR PERDIDO [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/1b8192c1cbe1fa40ded99a5e9cbbc940.jpg\" group-title=\"FILMES | Dramas Curtos\",CREDITO ROUBADO, AMOR PERDIDO [DUB]",
+  "nome": "AMOR PERDIDO [DUB]",
   "sigla": "APD",
   "cor": "#624f32",
   "cat": "Filmes",
@@ -262495,7 +262495,7 @@
  },
  {
   "num": 29167,
-  "nome": "AMOR PERMANECE [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/7db0b95b767887406c612ec1100dc8f2.jpg\" group-title=\"FILMES | Dramas Curtos\",INIMIGOS CAEM, AMOR PERMANECE [DUB]",
+  "nome": "AMOR PERMANECE [DUB]",
   "sigla": "APD",
   "cor": "#500f4d",
   "cat": "Filmes",
@@ -262504,7 +262504,7 @@
  },
  {
   "num": 29168,
-  "nome": "AMOR PROIBIDO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/fcbb6a5825aa7feb4939bcab014da440.jpg\" group-title=\"FILMES | Dramas Curtos\",LACOS TROCADOS, AMOR PROIBIDO [L]",
+  "nome": "AMOR PROIBIDO [L]",
   "sigla": "APL",
   "cor": "#1d3b3b",
   "cat": "Filmes",
@@ -262513,7 +262513,7 @@
  },
  {
   "num": 29169,
-  "nome": "APENAS DIGA SIM! [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/0f97617af4a1b68107a950b1b0309796.JPG\" group-title=\"FILMES | Dramas Curtos\",QUERIDO, APENAS DIGA SIM! [L]",
+  "nome": "APENAS DIGA SIM! [L]",
   "sigla": "ADS",
   "cor": "#04335a",
   "cat": "Filmes",
@@ -262522,7 +262522,7 @@
  },
  {
   "num": 29170,
-  "nome": "ATE ESCURIDAO FLORESCE [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/20f874a309fbc96d09fe30b0b7c8bcc8.jpg\" group-title=\"FILMES | Dramas Curtos\",ATRAS DE VOCE, ATE ESCURIDAO FLORESCE [DUB]",
+  "nome": "ATE ESCURIDAO FLORESCE [DUB]",
   "sigla": "AEF",
   "cor": "#343a7d",
   "cat": "Filmes",
@@ -262531,8 +262531,8 @@
  },
  {
   "num": 29171,
-  "nome": "CAMERA, ACAO [L] (2004)\" tvg-logo=\"https://image.tmdb.org/t/p/w300/2Rm4xsJnrZaZL0qPO2wBP5MJJpE.jpg\" group-title=\"FILMES | Dramas Curtos\",LUZES, CAMERA, ACAO [L] (2004)",
-  "sigla": "CAL",
+  "nome": "ACAO [L] (2004)",
+  "sigla": "ACA",
   "cor": "#737237",
   "cat": "Filmes",
   "qual": "",
@@ -262540,8 +262540,8 @@
  },
  {
   "num": 29172,
-  "nome": "Cara\" tvg-logo=\"https://image.tmdb.org/t/p/w600_and_h900_bestv2/9PP5gusHiYiu22dFiBi6WFrC3jw.jpg\" group-title=\"FILMES | Comédia\",Casa Comigo, Cara",
-  "sigla": "CTL",
+  "nome": "Cara",
+  "sigla": "CAR",
   "cor": "#564551",
   "cat": "Filmes",
   "qual": "",
@@ -262549,7 +262549,7 @@
  },
  {
   "num": 29173,
-  "nome": "CASEI COM UM ESTRANHO. [PARTE 1] [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/38edd84dbb739c91fa3aebb9c783fa68.jpg\" group-title=\"FILMES | Dramas Curtos\",PARA ME VINGAR DO EX, CASEI COM UM ESTRANHO. [PARTE 1] [L]",
+  "nome": "CASEI COM UM ESTRANHO. [PARTE 1] [L]",
   "sigla": "CCU",
   "cor": "#264f77",
   "cat": "Filmes",
@@ -262558,7 +262558,7 @@
  },
  {
   "num": 29174,
-  "nome": "CASEI COM UM ESTRANHO. [PARTE 2 ][L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/38edd84dbb739c91fa3aebb9c783fa68.jpg\" group-title=\"FILMES | Dramas Curtos\",PARA ME VINGAR DO EX, CASEI COM UM ESTRANHO. [PARTE 2 ][L]",
+  "nome": "CASEI COM UM ESTRANHO. [PARTE 2 ][L]",
   "sigla": "CCU",
   "cor": "#494e69",
   "cat": "Filmes",
@@ -262567,7 +262567,7 @@
  },
  {
   "num": 29175,
-  "nome": "CEO E MEU MARIDO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/7218393b09a414438480d2adbd42555e.jpg\" group-title=\"FILMES | Dramas Curtos\",NOSSA, CEO E MEU MARIDO [L]",
+  "nome": "CEO E MEU MARIDO [L]",
   "sigla": "CEM",
   "cor": "#5e6813",
   "cat": "Filmes",
@@ -262576,7 +262576,7 @@
  },
  {
   "num": 29176,
-  "nome": "CLARA DIZ NAO A MARCOS [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/a9e9f436d9997701510d70240d6e8025.jpg\" group-title=\"FILMES | Dramas Curtos\",DEPOIS DE RENASCEREM, CLARA DIZ NAO A MARCOS [L]",
+  "nome": "CLARA DIZ NAO A MARCOS [L]",
   "sigla": "CDN",
   "cor": "#4c5c74",
   "cat": "Filmes",
@@ -262585,7 +262585,7 @@
  },
  {
   "num": 29177,
-  "nome": "DESTINO AS CLARAS [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/7b2ca3d704c777f802ecdfc7efc6feea.jpg\" group-title=\"FILMES | Dramas Curtos\",ENCONTRO AS CEGAS, DESTINO AS CLARAS [L]",
+  "nome": "DESTINO AS CLARAS [L]",
   "sigla": "DAC",
   "cor": "#673d39",
   "cat": "Filmes",
@@ -262594,7 +262594,7 @@
  },
  {
   "num": 29178,
-  "nome": "DESTINO SELADO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/29a948cab68202d9ce8457a576fbdec9.JPG\" group-title=\"FILMES | Dramas Curtos\",ALFA TROCADO, DESTINO SELADO [L]",
+  "nome": "DESTINO SELADO [L]",
   "sigla": "DSL",
   "cor": "#28663a",
   "cat": "Filmes",
@@ -262603,7 +262603,7 @@
  },
  {
   "num": 29179,
-  "nome": "DIGA 'SIM'! [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/c1b980a90ffc6526952dfcc9c52fc9b9.jpg\" group-title=\"FILMES | Dramas Curtos\",TIO WILLIAM, DIGA 'SIM'! [L]",
+  "nome": "DIGA 'SIM'! [L]",
   "sigla": "DSL",
   "cor": "#341c53",
   "cat": "Filmes",
@@ -262612,7 +262612,7 @@
  },
  {
   "num": 29180,
-  "nome": "DIGA ME AMA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/9e731db924c425dee522180245434998.JPG\" group-title=\"FILMES | Dramas Curtos\",DIGA QUE SE LEMBRA, DIGA ME AMA [L]",
+  "nome": "DIGA ME AMA [L]",
   "sigla": "DMA",
   "cor": "#1d5e0b",
   "cat": "Filmes",
@@ -262621,7 +262621,7 @@
  },
  {
   "num": 29181,
-  "nome": "DIRETORA DE VOLTA[L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/2eb46091ccd7a003b65432732fb0b8f2.JPG\" group-title=\"FILMES | Dramas Curtos\",DIVORCIADA, DIRETORA DE VOLTA[L]",
+  "nome": "DIRETORA DE VOLTA[L]",
   "sigla": "DVL",
   "cor": "#7e167b",
   "cat": "Filmes",
@@ -262630,8 +262630,8 @@
  },
  {
   "num": 29182,
-  "nome": "DIVORCIADO, REUNIDO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/dcdfefecdffe64ffe9661fe1974a868b.jpg\" group-title=\"FILMES | Dramas Curtos\",CASADO, DIVORCIADO, REUNIDO [L]",
-  "sigla": "DRL",
+  "nome": "REUNIDO [L]",
+  "sigla": "REU",
   "cor": "#5c612d",
   "cat": "Filmes",
   "qual": "",
@@ -262639,7 +262639,7 @@
  },
  {
   "num": 29183,
-  "nome": "DOCE AMOR [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/ced80719964488359b38a571dc6e9bd6.JPG\" group-title=\"FILMES | Dramas Curtos\",CASAMENTO POR VINGANCA, DOCE AMOR [L]",
+  "nome": "DOCE AMOR [L]",
   "sigla": "DAL",
   "cor": "#7d3637",
   "cat": "Filmes",
@@ -262648,7 +262648,7 @@
  },
  {
   "num": 29184,
-  "nome": "Domador de Corações (Dublado)\" tvg-logo=\"https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000005323/42000005323.jpg\" group-title=\"FILMES | Dramas Curtos\",Senhor das Artes, Domador de Corações (Dublado)",
+  "nome": "Domador de Corações (Dublado)",
   "sigla": "DCD",
   "cor": "#55176d",
   "cat": "Filmes",
@@ -262657,7 +262657,7 @@
  },
  {
   "num": 29185,
-  "nome": "DORMI COM MEU CHEFE [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/471790e998548aa7f14a7e7b8caa63d0.jpg\" group-title=\"FILMES | Dramas Curtos\",MEU DEUS, DORMI COM MEU CHEFE [L]",
+  "nome": "DORMI COM MEU CHEFE [L]",
   "sigla": "DCM",
   "cor": "#7a180b",
   "cat": "Filmes",
@@ -262666,7 +262666,7 @@
  },
  {
   "num": 29186,
-  "nome": "E ELE ME MANDOU O CONVITE DE CASAMENTO [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/7de5a5fe9f2536cda70fc12cd28a9bef.jpg\" group-title=\"FILMES | Dramas Curtos\",CINCO ANOS DE AMOR SECRETO, E ELE ME MANDOU O CONVITE DE CASAMENTO [DUB]",
+  "nome": "E ELE ME MANDOU O CONVITE DE CASAMENTO [DUB]",
   "sigla": "EEM",
   "cor": "#794012",
   "cat": "Filmes",
@@ -262675,7 +262675,7 @@
  },
  {
   "num": 29187,
-  "nome": "E ELE ME MANDOU O CONVITE DE CASAMENTO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/2a7106b789b559879e3a1be8284e070b.jpg\" group-title=\"FILMES | Dramas Curtos\",CINCO ANOS DE AMOR SECRETO, E ELE ME MANDOU O CONVITE DE CASAMENTO [L]",
+  "nome": "E ELE ME MANDOU O CONVITE DE CASAMENTO [L]",
   "sigla": "EEM",
   "cor": "#311516",
   "cat": "Filmes",
@@ -262684,7 +262684,7 @@
  },
  {
   "num": 29188,
-  "nome": "ELA CASOU NA HORA [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/8bdd0773818a6bc95ff17fb2735eb01b.jpg\" group-title=\"FILMES | Dramas Curtos\",NOIVO FOGE ELA CASA COM OUTRO NO ALTAR! - O CANALHA FUGIU DO CASAMENTO, ELA CASOU NA HORA [DUB]",
+  "nome": "ELA CASOU NA HORA [DUB]",
   "sigla": "ECN",
   "cor": "#180019",
   "cat": "Filmes",
@@ -262693,7 +262693,7 @@
  },
  {
   "num": 29189,
-  "nome": "ELA DISSE NAO DE NOVO! [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/36c7396b8d2a3935e9189d80a90e61bf.jpg\" group-title=\"FILMES | Dramas Curtos\",CHEFE, ELA DISSE NAO DE NOVO! [L]",
+  "nome": "ELA DISSE NAO DE NOVO! [L]",
   "sigla": "EDN",
   "cor": "#620976",
   "cat": "Filmes",
@@ -262702,7 +262702,7 @@
  },
  {
   "num": 29190,
-  "nome": "ELA E A UNICA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/17b88e981259a9eeb7e564724064c50c.jpg\" group-title=\"FILMES | Dramas Curtos\",PARE O DESGOSTO, ELA E A UNICA [L]",
+  "nome": "ELA E A UNICA [L]",
   "sigla": "EEU",
   "cor": "#002423",
   "cat": "Filmes",
@@ -262711,7 +262711,7 @@
  },
  {
   "num": 29191,
-  "nome": "ELA E A VERDADEIRA HERDEIRA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/38ac99d8c438745282cae7c943546271.jpg\" group-title=\"FILMES | Dramas Curtos\",LARGUE O BLING, ELA E A VERDADEIRA HERDEIRA [L]",
+  "nome": "ELA E A VERDADEIRA HERDEIRA [L]",
   "sigla": "EEV",
   "cor": "#1b5b76",
   "cat": "Filmes",
@@ -262720,7 +262720,7 @@
  },
  {
   "num": 29192,
-  "nome": "ELA E MUITO LEGAL [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/2988a988f5011a088ee0007eb2408dd0.JPG\" group-title=\"FILMES | Dramas Curtos\",DEPOIS DE RENASCER, ELA E MUITO LEGAL [L]",
+  "nome": "ELA E MUITO LEGAL [L]",
   "sigla": "EEM",
   "cor": "#6a270b",
   "cat": "Filmes",
@@ -262729,8 +262729,8 @@
  },
  {
   "num": 29193,
-  "nome": "ELA NAO E A PESSOA CERTA - CHAMPION, SHE'S NOT THE ONE[L] [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/1571914e8a468398f4d7a23f29cec8e7.JPG\" group-title=\"FILMES | Dramas Curtos\",CAMPEAO, ELA NAO E A PESSOA CERTA - CHAMPION, SHE'S NOT THE ONE[L] [L]",
-  "sigla": "ENE",
+  "nome": "SHE'S NOT THE ONE[L] [L]",
+  "sigla": "SSN",
   "cor": "#6f5e57",
   "cat": "Filmes",
   "qual": "",
@@ -262738,7 +262738,7 @@
  },
  {
   "num": 29194,
-  "nome": "ELA TAMBEM FICOU [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/77f2fa4e52ef212577f1532b23b6581d.jpg\" group-title=\"FILMES | Dramas Curtos\",ENTRE MEUS LEGADOS, ELA TAMBEM FICOU [DUB]",
+  "nome": "ELA TAMBEM FICOU [DUB]",
   "sigla": "ETF",
   "cor": "#2a1f70",
   "cat": "Filmes",
@@ -262747,7 +262747,7 @@
  },
  {
   "num": 29195,
-  "nome": "ELE APAIXONOU [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/3433cf39bed12fd8ef303bc78ed9c9a9.jpg\" group-title=\"FILMES | Dramas Curtos\",ELA ARMOU, ELE APAIXONOU [DUB]",
+  "nome": "ELE APAIXONOU [DUB]",
   "sigla": "EAD",
   "cor": "#620477",
   "cat": "Filmes",
@@ -262756,7 +262756,7 @@
  },
  {
   "num": 29196,
-  "nome": "ENCONTREI VOCE - BABY I FOUND YOU [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/fe439e2c0dc1f8ee7bd7467822743a34.jpg\" group-title=\"FILMES | Dramas Curtos\",QUERIDA, ENCONTREI VOCE - BABY I FOUND YOU [L]",
+  "nome": "ENCONTREI VOCE - BABY I FOUND YOU [L]",
   "sigla": "EVB",
   "cor": "#7c2553",
   "cat": "Filmes",
@@ -262765,7 +262765,7 @@
  },
  {
   "num": 29197,
-  "nome": "ENTAO EU VOU PARA O INFERNO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/5c7e17f46a5914a65dca459b82c80afb.jpg\" group-title=\"FILMES | Dramas Curtos\",SE AMAR VOCE E PECADO, ENTAO EU VOU PARA O INFERNO [L]",
+  "nome": "ENTAO EU VOU PARA O INFERNO [L]",
   "sigla": "EEV",
   "cor": "#1d364c",
   "cat": "Filmes",
@@ -262774,7 +262774,7 @@
  },
  {
   "num": 29198,
-  "nome": "ESSE E O MEU CARRO! [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/235e7b9a997779d956b6f6b4a2226304.jpg\" group-title=\"FILMES | Dramas Curtos\",AMANTE, ESSE E O MEU CARRO! [DUB]",
+  "nome": "ESSE E O MEU CARRO! [DUB]",
   "sigla": "EEM",
   "cor": "#1c3609",
   "cat": "Filmes",
@@ -262783,7 +262783,7 @@
  },
  {
   "num": 29199,
-  "nome": "ESTE REALMENTE E SEU FILHO BIOLOGICO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/7ce52342af6e2d2f9db0821ba3be5ce2.jpg\" group-title=\"FILMES | Dramas Curtos\",SR. HUO, ESTE REALMENTE E SEU FILHO BIOLOGICO [L]",
+  "nome": "ESTE REALMENTE E SEU FILHO BIOLOGICO [L]",
   "sigla": "ERE",
   "cor": "#581b5d",
   "cat": "Filmes",
@@ -262792,7 +262792,7 @@
  },
  {
   "num": 29200,
-  "nome": "EU ESCOLHI A MINHA MUSA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/6a474ba34335d1e870218aeb986ea467.jpg\" group-title=\"FILMES | Dramas Curtos\",DAS CINZAS DO PASSADO, EU ESCOLHI A MINHA MUSA [L]",
+  "nome": "EU ESCOLHI A MINHA MUSA [L]",
   "sigla": "EEM",
   "cor": "#716224",
   "cat": "Filmes",
@@ -262801,7 +262801,7 @@
  },
  {
   "num": 29201,
-  "nome": "EU ME TORNEI CASAMENTEIRA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/92721ffc0da35b0a139a02a7aa6965da.jpg\" group-title=\"FILMES | Dramas Curtos\",DEPOIS DA TRAICAO, EU ME TORNEI CASAMENTEIRA [L]",
+  "nome": "EU ME TORNEI CASAMENTEIRA [L]",
   "sigla": "EMT",
   "cor": "#592b45",
   "cat": "Filmes",
@@ -262810,7 +262810,7 @@
  },
  {
   "num": 29202,
-  "nome": "EU NAO MINTO MAIS [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/076eba855c2d34f46445b100c8c2ba07.jpg\" group-title=\"FILMES | Dramas Curtos\",PULSEIRA DA MENTIRA - MAMAE, EU NAO MINTO MAIS [DUB]",
+  "nome": "EU NAO MINTO MAIS [DUB]",
   "sigla": "ENM",
   "cor": "#251a3b",
   "cat": "Filmes",
@@ -262819,7 +262819,7 @@
  },
  {
   "num": 29203,
-  "nome": "EU NAO QUERO O DIVORCIO! - MARIDO TROCADO ERRO CONSERTADO [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/1c190d25423cc03a0302a9056451b52f.jpg\" group-title=\"FILMES | Dramas Curtos\",EU NAO QUERO O DIVORCIO - NAO CHORA AMOR, EU NAO QUERO O DIVORCIO! - MARIDO TROCADO ERRO CONSERTADO [DUB]",
+  "nome": "EU NAO QUERO O DIVORCIO! - MARIDO TROCADO ERRO CONSERTADO [DUB]",
   "sigla": "ENQ",
   "cor": "#131d7c",
   "cat": "Filmes",
@@ -262828,7 +262828,7 @@
  },
  {
   "num": 29204,
-  "nome": "Eu Reergo ( Legendado )\" tvg-logo=\"https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000122299/41000122299.jpg\" group-title=\"FILMES | Dramas Curtos\",Pelo Sangue e Traição, Eu Reergo ( Legendado )",
+  "nome": "Eu Reergo ( Legendado )",
   "sigla": "ERL",
   "cor": "#4f3537",
   "cat": "Filmes",
@@ -262837,7 +262837,7 @@
  },
  {
   "num": 29205,
-  "nome": "FEROZ E IMPARAVEL [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/52a9dad60193a26f4f51da74a4864ec4.jpg\" group-title=\"FILMES | Dramas Curtos\",A HERDEIRA QUERIDA BELA, FEROZ E IMPARAVEL [L]",
+  "nome": "FEROZ E IMPARAVEL [L]",
   "sigla": "FEI",
   "cor": "#252e6e",
   "cat": "Filmes",
@@ -262846,7 +262846,7 @@
  },
  {
   "num": 29206,
-  "nome": "FILHO E NORA SURTAM [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/f9ff1a71aac9d98a685aab7a24f70fde.jpg\" group-title=\"FILMES | Dramas Curtos\",RENASCE, FILHO E NORA SURTAM [DUB]",
+  "nome": "FILHO E NORA SURTAM [DUB]",
   "sigla": "FEN",
   "cor": "#6a3f0f",
   "cat": "Filmes",
@@ -262855,7 +262855,7 @@
  },
  {
   "num": 29207,
-  "nome": "FIM DE TUDO [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/f238659707ade1d8b8a51fc69675fddc.jpg\" group-title=\"FILMES | Dramas Curtos\",APOS A NEVE, FIM DE TUDO [DUB]",
+  "nome": "FIM DE TUDO [DUB]",
   "sigla": "FTD",
   "cor": "#015314",
   "cat": "Filmes",
@@ -262864,7 +262864,7 @@
  },
  {
   "num": 29208,
-  "nome": "Fiz Isso (Dublado)\" tvg-logo=\"https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000114773/41000114773.jpg\" group-title=\"FILMES | Dramas Curtos\",Imortal? Já Estive Lá, Fiz Isso (Dublado)",
+  "nome": "Fiz Isso (Dublado)",
   "sigla": "FID",
   "cor": "#621379",
   "cat": "Filmes",
@@ -262873,7 +262873,7 @@
  },
  {
   "num": 29209,
-  "nome": "FIZ ISSO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/7d52cda475a73aa1a857fdf5209ab1ed.jpg\" group-title=\"FILMES | Dramas Curtos\",IMORTAL JA ESTIVE LA, FIZ ISSO [L]",
+  "nome": "FIZ ISSO [L]",
   "sigla": "FIL",
   "cor": "#086315",
   "cat": "Filmes",
@@ -262882,7 +262882,7 @@
  },
  {
   "num": 29210,
-  "nome": "FOCADA NO TRABALHO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/ae3d376ae4ecbbefc5aed684cb6c57c6.JPG\" group-title=\"FILMES | Dramas Curtos\",CANSADA DE MIMO, FOCADA NO TRABALHO [L]",
+  "nome": "FOCADA NO TRABALHO [L]",
   "sigla": "FNT",
   "cor": "#787d6e",
   "cat": "Filmes",
@@ -262891,7 +262891,7 @@
  },
  {
   "num": 29211,
-  "nome": "Franklin! 4K [HDR]\" tvg-logo=\"https://image.tmdb.org/t/p/w600_and_h900_bestv2/6dwcPO0s16ku9EjYVgnfSLGoNVB.jpg\" group-title=\"FILMES | 4K UHD\",Snoopy Apresenta: Seja Bem-vindo, Franklin! 4K [HDR]",
+  "nome": "Franklin! 4K [HDR]",
   "sigla": "FKH",
   "cor": "#694553",
   "cat": "Filmes",
@@ -262900,8 +262900,8 @@
  },
  {
   "num": 29212,
-  "nome": "GORDA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/3c6b52f0b340d2f5628553834d7c1a7c.jpg\" group-title=\"FILMES | Dramas Curtos\",QUEIME MINHA, GORDA [L]",
-  "sigla": "GLT",
+  "nome": "GORDA [L]",
+  "sigla": "GOR",
   "cor": "#18544e",
   "cat": "Filmes",
   "qual": "",
@@ -262909,7 +262909,7 @@
  },
  {
   "num": 29213,
-  "nome": "HUMILHACAO E VINGANCA [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/aefa5466d5c34de6f1d84dfa2fb408c9.jpg\" group-title=\"FILMES | Dramas Curtos\",JANTAR, HUMILHACAO E VINGANCA [DUB]",
+  "nome": "HUMILHACAO E VINGANCA [DUB]",
   "sigla": "HEV",
   "cor": "#773168",
   "cat": "Filmes",
@@ -262918,7 +262918,7 @@
  },
  {
   "num": 29214,
-  "nome": "MAMAE ARRANJOU ALGUEM BEM MELHOR! [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/7c55860b8c66d3a00e954eddbc95f58c.jpg\" group-title=\"FILMES | Dramas Curtos\",PAPAI, MAMAE ARRANJOU ALGUEM BEM MELHOR! [DUB]",
+  "nome": "MAMAE ARRANJOU ALGUEM BEM MELHOR! [DUB]",
   "sigla": "MAA",
   "cor": "#5c4b5f",
   "cat": "Filmes",
@@ -262927,7 +262927,7 @@
  },
  {
   "num": 29215,
-  "nome": "MAS PRECISA SER MIMADA. - BEAUTY CAN FLIRT NEED TO BE PAMPERED [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/3dd4b71587f52b3ddf79350b1c585521.jpg\" group-title=\"FILMES | Dramas Curtos\",A BELEZA PODE FLERTAR, MAS PRECISA SER MIMADA. - BEAUTY CAN FLIRT NEED TO BE PAMPERED [L]",
+  "nome": "MAS PRECISA SER MIMADA. - BEAUTY CAN FLIRT NEED TO BE PAMPERED [L]",
   "sigla": "MPS",
   "cor": "#7c4670",
   "cat": "Filmes",
@@ -262936,7 +262936,7 @@
  },
  {
   "num": 29216,
-  "nome": "ME CASEI EM LAS VEGAS! [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/db330b16fdcc09f5d9bdd2f36e58c160.JPG\" group-title=\"FILMES | Dramas Curtos\",MEU DEUS, ME CASEI EM LAS VEGAS! [L]",
+  "nome": "ME CASEI EM LAS VEGAS! [L]",
   "sigla": "MCE",
   "cor": "#625e58",
   "cat": "Filmes",
@@ -262945,7 +262945,7 @@
  },
  {
   "num": 29217,
-  "nome": "ME MIMAM [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/88a59b891547059590c719aa0108eb1e.JPG\" group-title=\"FILMES | Dramas Curtos\",DEPOIS QUE ELE OUVIU, ME MIMAM [L]",
+  "nome": "ME MIMAM [L]",
   "sigla": "MML",
   "cor": "#082916",
   "cat": "Filmes",
@@ -262954,7 +262954,7 @@
  },
  {
   "num": 29218,
-  "nome": "ME TORNEI A NOIVA SORTUDA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/1cea81c474bd05be3ab1e5f407517a5e.jpg\" group-title=\"FILMES | Dramas Curtos\",DIGA SIM AO AMOR - PERDER E REENCONTRAR - APOS A PRISAO, ME TORNEI A NOIVA SORTUDA [L]",
+  "nome": "ME TORNEI A NOIVA SORTUDA [L]",
   "sigla": "MTN",
   "cor": "#4e3070",
   "cat": "Filmes",
@@ -262963,8 +262963,8 @@
  },
  {
   "num": 29219,
-  "nome": "ME TORNEI O EX-MARIDO DE UMA FAMILIA RICA, BAI YUEGUANG [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/082c3f17a8e076abd0e99970f1ced1bf.jpg\" group-title=\"FILMES | Dramas Curtos\",OUVI DIZER QUE DEPOIS QUE MORRI, ME TORNEI O EX-MARIDO DE UMA FAMILIA RICA, BAI YUEGUANG [L]",
-  "sigla": "MTE",
+  "nome": "BAI YUEGUANG [L]",
+  "sigla": "BYL",
   "cor": "#5f615b",
   "cat": "Filmes",
   "qual": "",
@@ -262972,7 +262972,7 @@
  },
  {
   "num": 29220,
-  "nome": "Menos a Beleza (Dublado)\" tvg-logo=\"https://thwztchapter.dramaboxdb.com/data/cppartner/4x2/42x0/420x0/42000004763/42000004763.jpg\" group-title=\"FILMES | Dramas Curtos\",Bolsista de Ouro: Tudo é Negócio, Menos a Beleza (Dublado)",
+  "nome": "Menos a Beleza (Dublado)",
   "sigla": "MBD",
   "cor": "#1d2d3b",
   "cat": "Filmes",
@@ -262981,7 +262981,7 @@
  },
  {
   "num": 29221,
-  "nome": "MENTIRAS E DESTINO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/87da3ba694e28f403700c251243b2061.jpg\" group-title=\"FILMES | Dramas Curtos\",NOITE, MENTIRAS E DESTINO [L]",
+  "nome": "MENTIRAS E DESTINO [L]",
   "sigla": "MED",
   "cor": "#7a7a63",
   "cat": "Filmes",
@@ -262990,7 +262990,7 @@
  },
  {
   "num": 29222,
-  "nome": "MEU AMOR O PLANO PERFEITO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/c79921e9498d9553e20d0514e5d0774d.JPG\" group-title=\"FILMES | Dramas Curtos\",MEU EX, MEU AMOR O PLANO PERFEITO [L]",
+  "nome": "MEU AMOR O PLANO PERFEITO [L]",
   "sigla": "MAP",
   "cor": "#2f4839",
   "cat": "Filmes",
@@ -262999,7 +262999,7 @@
  },
  {
   "num": 29223,
-  "nome": "MEU BILIONARIO. [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/3a74a13558227a5a78918a99450a89dc.JPG\" group-title=\"FILMES | Dramas Curtos\",VAMOS NOS CASAR, MEU BILIONARIO. [L]",
+  "nome": "MEU BILIONARIO. [L]",
   "sigla": "MBL",
   "cor": "#17065f",
   "cat": "Filmes",
@@ -263008,7 +263008,7 @@
  },
  {
   "num": 29224,
-  "nome": "MEU CEO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/2ddcddbae2e338090c301c9f230ac415.jpg\" group-title=\"FILMES | Dramas Curtos\",MEU AMOR VIRTUAL, MEU CEO [L]",
+  "nome": "MEU CEO [L]",
   "sigla": "MCL",
   "cor": "#0f1858",
   "cat": "Filmes",
@@ -263017,7 +263017,7 @@
  },
  {
   "num": 29225,
-  "nome": "MEU CORACAO NAO ESTA A VENDA - AMOR NAO E O JOGO DELA [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/b834833fac3367a7669e0be5aaa9fa45.jpg\" group-title=\"FILMES | Dramas Curtos\",MAOS LONGE, MEU CORACAO NAO ESTA A VENDA - AMOR NAO E O JOGO DELA [DUB]",
+  "nome": "MEU CORACAO NAO ESTA A VENDA - AMOR NAO E O JOGO DELA [DUB]",
   "sigla": "MCN",
   "cor": "#08201e",
   "cat": "Filmes",
@@ -263026,7 +263026,7 @@
  },
  {
   "num": 29226,
-  "nome": "MEU MARIDO BILIONARIO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/370f496409498ef11c4a25ac87f2758c.jpg\" group-title=\"FILMES | Dramas Curtos\",ABRA SEUS OLHOS, MEU MARIDO BILIONARIO [L]",
+  "nome": "MEU MARIDO BILIONARIO [L]",
   "sigla": "MMB",
   "cor": "#052479",
   "cat": "Filmes",
@@ -263035,7 +263035,7 @@
  },
  {
   "num": 29227,
-  "nome": "MEU MARIDO CEO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/680bc41fbf1d553c976af04ff5eaf17b.JPG\" group-title=\"FILMES | Dramas Curtos\",VOCE ESTA BLOQUEADO, MEU MARIDO CEO [L]",
+  "nome": "MEU MARIDO CEO [L]",
   "sigla": "MMC",
   "cor": "#612974",
   "cat": "Filmes",
@@ -263044,7 +263044,7 @@
  },
  {
   "num": 29228,
-  "nome": "MEU TRILIONARIO! [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/8681665962fbe0d0785d38569d44d8a4.jpg\" group-title=\"FILMES | Dramas Curtos\",FELIZ NATAL, MEU TRILIONARIO! [L]",
+  "nome": "MEU TRILIONARIO! [L]",
   "sigla": "MTL",
   "cor": "#21074b",
   "cat": "Filmes",
@@ -263053,7 +263053,7 @@
  },
  {
   "num": 29229,
-  "nome": "MIMADA POR TRES IRMAOS PODEROSOS [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/d861ee6213b6752113abd468105f6129.JPG\" group-title=\"FILMES | Dramas Curtos\",APOS O TERMINO, MIMADA POR TRES IRMAOS PODEROSOS [L]",
+  "nome": "MIMADA POR TRES IRMAOS PODEROSOS [L]",
   "sigla": "MPT",
   "cor": "#5a552a",
   "cat": "Filmes",
@@ -263062,7 +263062,7 @@
  },
  {
   "num": 29230,
-  "nome": "MINHA EX-ESPOSA VIROU UMA BILIONARIA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/e9379b23fc6bfcdcfdde3d7020333a93.jpg\" group-title=\"FILMES | Dramas Curtos\",APOS O DIVORCIO, MINHA EX-ESPOSA VIROU UMA BILIONARIA [L]",
+  "nome": "MINHA EX-ESPOSA VIROU UMA BILIONARIA [L]",
   "sigla": "MEE",
   "cor": "#461f4e",
   "cat": "Filmes",
@@ -263071,7 +263071,7 @@
  },
  {
   "num": 29231,
-  "nome": "MINHA QUERIDA FILHA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/001e7a67904cf709475635fb7367e968.jpg\" group-title=\"FILMES | Dramas Curtos\",DESCULPE, MINHA QUERIDA FILHA [L]",
+  "nome": "MINHA QUERIDA FILHA [L]",
   "sigla": "MQF",
   "cor": "#641f3e",
   "cat": "Filmes",
@@ -263080,8 +263080,8 @@
  },
  {
   "num": 29232,
-  "nome": "MINHA VIDA DE MAFIA! - BRING IT ON, MY MAFIA LIFE! [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/cd773f17597c5e7a86b1ec47cb8da845.jpg\" group-title=\"FILMES | Dramas Curtos\",TRAGA, MINHA VIDA DE MAFIA! - BRING IT ON, MY MAFIA LIFE! [L]",
-  "sigla": "MVM",
+  "nome": "MY MAFIA LIFE! [L]",
+  "sigla": "MML",
   "cor": "#164916",
   "cat": "Filmes",
   "qual": "",
@@ -263089,7 +263089,7 @@
  },
  {
   "num": 29233,
-  "nome": "Morte e Ressurreição (Dublado)\" tvg-logo=\"https://thwztchapter.dramaboxdb.com/data/cppartner/4x1/41x0/410x0/41000117991/41000117991.jpg\" group-title=\"FILMES | Dramas Curtos\",Amor, Morte e Ressurreição (Dublado)",
+  "nome": "Morte e Ressurreição (Dublado)",
   "sigla": "MER",
   "cor": "#7d610c",
   "cat": "Filmes",
@@ -263098,7 +263098,7 @@
  },
  {
   "num": 29234,
-  "nome": "Mãe Faxineira Expôs Sua Riqueza [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/ex-L8Sm9dkfj7jM94LHfbu8e5pAc3EBFWkn_1EvI1uypfARKW1zR4UAeDRFZoxEf1WRMvYDnBfC0fqkzzFc9MfrNsHveA4barMsLv5kkuyjqQkcJ8ACEuYPioTyTjvgSNLU5bqtiYn5mWU9gSx-y-foOED5_6R0OjIP0a14MgdBPemrQj4HYaq5I2Km924-G.jpg\" group-title=\"FILMES | Dramas Curtos\",Após Conhecer Parentes, Mãe Faxineira Expôs Sua Riqueza [L]",
+  "nome": "Mãe Faxineira Expôs Sua Riqueza [L]",
   "sigla": "MFE",
   "cor": "#3b706e",
   "cat": "Filmes",
@@ -263107,7 +263107,7 @@
  },
  {
   "num": 29235,
-  "nome": "NAO AMANTE [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/24243f6e2764a03ef46ed3b852478637.jpg\" group-title=\"FILMES | Dramas Curtos\",RAINHA, NAO AMANTE [L]",
+  "nome": "NAO AMANTE [L]",
   "sigla": "NAL",
   "cor": "#231d61",
   "cat": "Filmes",
@@ -263116,7 +263116,7 @@
  },
  {
   "num": 29236,
-  "nome": "NAO DOU A MINIMA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/57474d2d43dbf9f30c0577ea83cb00d8.jpg\" group-title=\"FILMES | Dramas Curtos\",NESTA VIDA, NAO DOU A MINIMA [L]",
+  "nome": "NAO DOU A MINIMA [L]",
   "sigla": "NDM",
   "cor": "#470608",
   "cat": "Filmes",
@@ -263125,7 +263125,7 @@
  },
  {
   "num": 29237,
-  "nome": "NAO E ALGUEM PARA MEXER [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/e30127f075eb4f3e7cce877310ceccd6.jpg\" group-title=\"FILMES | Dramas Curtos\",GENIO MEDICA, NAO E ALGUEM PARA MEXER [L]",
+  "nome": "NAO E ALGUEM PARA MEXER [L]",
   "sigla": "NEA",
   "cor": "#083b4f",
   "cat": "Filmes",
@@ -263134,7 +263134,7 @@
  },
  {
   "num": 29238,
-  "nome": "NAO HA MAIS VOLTA [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/f1c026f5c2353bf34c867180d8b23e1e.jpg\" group-title=\"FILMES | Dramas Curtos\",DEPOIS DISSO, NAO HA MAIS VOLTA [DUB]",
+  "nome": "NAO HA MAIS VOLTA [DUB]",
   "sigla": "NHM",
   "cor": "#5e5430",
   "cat": "Filmes",
@@ -263143,7 +263143,7 @@
  },
  {
   "num": 29239,
-  "nome": "NO MEU ABRACO [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/143c143e9f7b4c20739bf8c3b21b7743.jpg\" group-title=\"FILMES | Dramas Curtos\",NOITE ARDENTE, NO MEU ABRACO [DUB]",
+  "nome": "NO MEU ABRACO [DUB]",
   "sigla": "NMA",
   "cor": "#6a1a0a",
   "cat": "Filmes",
@@ -263152,7 +263152,7 @@
  },
  {
   "num": 29240,
-  "nome": "NOIVO DESTINADO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/36580a90b246515a1fd99c977a024042.jpg\" group-title=\"FILMES | Dramas Curtos\",CASAMENTO ERRADO, NOIVO DESTINADO [L]",
+  "nome": "NOIVO DESTINADO [L]",
   "sigla": "NDL",
   "cor": "#6c007b",
   "cat": "Filmes",
@@ -263161,8 +263161,8 @@
  },
  {
   "num": 29241,
-  "nome": "O BUQUE E MEU - DEPOIS DE REENCARNAR, JOGUEI O BUQUE NO LIXO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/dad5c0828fedfdddab3d964d2208b6b6.jpg\" group-title=\"FILMES | Dramas Curtos\",DESTA VEZ, O BUQUE E MEU - DEPOIS DE REENCARNAR, JOGUEI O BUQUE NO LIXO [L]",
-  "sigla": "BEM",
+  "nome": "JOGUEI O BUQUE NO LIXO [L]",
+  "sigla": "JBN",
   "cor": "#393974",
   "cat": "Filmes",
   "qual": "",
@@ -263170,7 +263170,7 @@
  },
  {
   "num": 29242,
-  "nome": "O REMORSO DELE [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/bdc4655fa8bb47b009b33d9fc83d122b.jpg\" group-title=\"FILMES | Dramas Curtos\",O SEU SEGREDO, O REMORSO DELE [DUB]",
+  "nome": "O REMORSO DELE [DUB]",
   "sigla": "RDD",
   "cor": "#2e107c",
   "cat": "Filmes",
@@ -263179,7 +263179,7 @@
  },
  {
   "num": 29243,
-  "nome": "O REMORSO DELE ARDE [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/bd3799483255047bd6249a1d57d32e11.jpg\" group-title=\"FILMES | Dramas Curtos\",ENTRE AS CINZAS, O REMORSO DELE ARDE [DUB]",
+  "nome": "O REMORSO DELE ARDE [DUB]",
   "sigla": "RDA",
   "cor": "#617e5e",
   "cat": "Filmes",
@@ -263188,7 +263188,7 @@
  },
  {
   "num": 29244,
-  "nome": "O SIMPLES DE FAZ DE CONTA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/29dbbbed425a788ad7770949399a8aca.jpg\" group-title=\"FILMES | Dramas Curtos\",MEU MARIDO, O SIMPLES DE FAZ DE CONTA [L]",
+  "nome": "O SIMPLES DE FAZ DE CONTA [L]",
   "sigla": "SFC",
   "cor": "#04294f",
   "cat": "Filmes",
@@ -263197,7 +263197,7 @@
  },
  {
   "num": 29245,
-  "nome": "PAIXAO DESTINADA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/41dfdf529a8c865333485004d451b95e.jpg\" group-title=\"FILMES | Dramas Curtos\",GRAVIDEZ INESPERADA, PAIXAO DESTINADA [L]",
+  "nome": "PAIXAO DESTINADA [L]",
   "sigla": "PDL",
   "cor": "#5a451c",
   "cat": "Filmes",
@@ -263206,7 +263206,7 @@
  },
  {
   "num": 29246,
-  "nome": "PAPAI CHEFE SE RENDA AGORA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/fe2391aecc16025810e068cd1e642ff4.jpg\" group-title=\"FILMES | Dramas Curtos\",CINCO BEBES A CAMINHO, PAPAI CHEFE SE RENDA AGORA [L]",
+  "nome": "PAPAI CHEFE SE RENDA AGORA [L]",
   "sigla": "PCS",
   "cor": "#41782a",
   "cat": "Filmes",
@@ -263215,7 +263215,7 @@
  },
  {
   "num": 29247,
-  "nome": "PAPAI ESTA ARREPENDIDO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/5ae5b276c47d5aa78d001cf419bf553a.jpg\" group-title=\"FILMES | Dramas Curtos\",MAMAE NAO CHORE, PAPAI ESTA ARREPENDIDO [L]",
+  "nome": "PAPAI ESTA ARREPENDIDO [L]",
   "sigla": "PEA",
   "cor": "#3d0f32",
   "cat": "Filmes",
@@ -263224,8 +263224,8 @@
  },
  {
   "num": 29248,
-  "nome": "POR FAVOR LEVE MAMAE - BILLIONAIRE TWINS DADDY, PLEASE TAKE MOMMY [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/3cd6ecd51ce7df24c02321bf8137b572.jpg\" group-title=\"FILMES | Dramas Curtos\",BILIONARIO GEMEOS PAPAI, POR FAVOR LEVE MAMAE - BILLIONAIRE TWINS DADDY, PLEASE TAKE MOMMY [L]",
-  "sigla": "PFL",
+  "nome": "PLEASE TAKE MOMMY [L]",
+  "sigla": "PTM",
   "cor": "#642e23",
   "cat": "Filmes",
   "qual": "",
@@ -263233,8 +263233,8 @@
  },
  {
   "num": 29249,
-  "nome": "POR FAVOR, ACORDE [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/46e582edc97b3c0b1c78095e21af6883.JPG\" group-title=\"FILMES | Dramas Curtos\",MARIDO MALVADO, POR FAVOR, ACORDE [L]",
-  "sigla": "PFA",
+  "nome": "ACORDE [L]",
+  "sigla": "ACO",
   "cor": "#7a5929",
   "cat": "Filmes",
   "qual": "",
@@ -263242,8 +263242,8 @@
  },
  {
   "num": 29250,
-  "nome": "POR FAVOR, CASE COMIGO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/21585ac0bcc848404fab080d26cf523c.jpg\" group-title=\"FILMES | Dramas Curtos\",OI, POR FAVOR, CASE COMIGO [L]",
-  "sigla": "PFC",
+  "nome": "CASE COMIGO [L]",
+  "sigla": "CCL",
   "cor": "#202324",
   "cat": "Filmes",
   "qual": "",
@@ -263251,7 +263251,7 @@
  },
  {
   "num": 29251,
-  "nome": "RENASCIDO DO DOR [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/96357b8039123bd4745dfcd959080729.jpg\" group-title=\"FILMES | Dramas Curtos\",REFEM DO AMOR, RENASCIDO DO DOR [DUB]",
+  "nome": "RENASCIDO DO DOR [DUB]",
   "sigla": "RDD",
   "cor": "#5f0677",
   "cat": "Filmes",
@@ -263260,7 +263260,7 @@
  },
  {
   "num": 29252,
-  "nome": "RENDA-SE A MIM [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/764de0cca9778e260f60cca2f9e8113f.jpg\" group-title=\"FILMES | Dramas Curtos\",MEU GANGSTER, RENDA-SE A MIM [L]",
+  "nome": "RENDA-SE A MIM [L]",
   "sigla": "RSM",
   "cor": "#0c2c4b",
   "cat": "Filmes",
@@ -263269,7 +263269,7 @@
  },
  {
   "num": 29253,
-  "nome": "ROUBANDO SEU CORACAO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/d9ee9566a1230f201e2b631bb92d191b.jpg\" group-title=\"FILMES | Dramas Curtos\",CARREGANDO SEUS BEBES, ROUBANDO SEU CORACAO [L]",
+  "nome": "ROUBANDO SEU CORACAO [L]",
   "sigla": "RSC",
   "cor": "#1b755c",
   "cat": "Filmes",
@@ -263278,7 +263278,7 @@
  },
  {
   "num": 29254,
-  "nome": "SEU ARREPENDIMENTO TARDE [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/ee268fc54752d4c203f2801b95aa2743.jpg\" group-title=\"FILMES | Dramas Curtos\",MINHA DOR, SEU ARREPENDIMENTO TARDE [L]",
+  "nome": "SEU ARREPENDIMENTO TARDE [L]",
   "sigla": "SAT",
   "cor": "#763236",
   "cat": "Filmes",
@@ -263287,7 +263287,7 @@
  },
  {
   "num": 29255,
-  "nome": "SEU OLHAR [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/505b856c279c0804c601d190fe4d8c90.jpg\" group-title=\"FILMES | Dramas Curtos\",MINHA VISAO, SEU OLHAR [L]",
+  "nome": "SEU OLHAR [L]",
   "sigla": "SOL",
   "cor": "#502607",
   "cat": "Filmes",
@@ -263296,7 +263296,7 @@
  },
  {
   "num": 29256,
-  "nome": "SEUS GEMEOS PODEM SER MEUS. - MR. CEO YOUR TWINS MIGHT BE MINE [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/dca29454e5b404b149151a84c4838797.jpg\" group-title=\"FILMES | Dramas Curtos\",SENHOR CEO, SEUS GEMEOS PODEM SER MEUS. - MR. CEO YOUR TWINS MIGHT BE MINE [L]",
+  "nome": "SEUS GEMEOS PODEM SER MEUS. - MR. CEO YOUR TWINS MIGHT BE MINE [L]",
   "sigla": "SGP",
   "cor": "#38193f",
   "cat": "Filmes",
@@ -263305,7 +263305,7 @@
  },
  {
   "num": 29257,
-  "nome": "SO A TI [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/5c5f1fd70f2087fe3e148d396ec54ce4.jpg\" group-title=\"FILMES | Dramas Curtos\",POR TODA A VIDA, SO A TI [L]",
+  "nome": "SO A TI [L]",
   "sigla": "STL",
   "cor": "#3d7516",
   "cat": "Filmes",
@@ -263314,7 +263314,7 @@
  },
  {
   "num": 29258,
-  "nome": "SOLTEIRO E DESEJADO [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/abaaf22e6300d3087a933b4a69627e55.jpg\" group-title=\"FILMES | Dramas Curtos\",DO SIMPLORIO AO SIGMA RICO, SOLTEIRO E DESEJADO [DUB]",
+  "nome": "SOLTEIRO E DESEJADO [DUB]",
   "sigla": "SED",
   "cor": "#567c54",
   "cat": "Filmes",
@@ -263323,7 +263323,7 @@
  },
  {
   "num": 29259,
-  "nome": "SOMBRIA VINGANCA [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/ff691264ff533314cba30846b307107c.jpg\" group-title=\"FILMES | Dramas Curtos\",DOCE INOCENCIA, SOMBRIA VINGANCA [L]",
+  "nome": "SOMBRIA VINGANCA [L]",
   "sigla": "SVL",
   "cor": "#4c5524",
   "cat": "Filmes",
@@ -263332,7 +263332,7 @@
  },
  {
   "num": 29260,
-  "nome": "SOU EU A VERDADEIRA PRINCESA [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/8ed2fef4321c4531bce1e1b19f889954.jpg\" group-title=\"FILMES | Dramas Curtos\",BEBEZITA, SOU EU A VERDADEIRA PRINCESA [DUB]",
+  "nome": "SOU EU A VERDADEIRA PRINCESA [DUB]",
   "sigla": "SEV",
   "cor": "#1e1c48",
   "cat": "Filmes",
@@ -263341,7 +263341,7 @@
  },
  {
   "num": 29261,
-  "nome": "SR MVP DO FUTEBOL [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/de68d26541a44643624903d89742ab33.jpg\" group-title=\"FILMES | Dramas Curtos\",VOCE ESTA DEMITIDO, SR MVP DO FUTEBOL [DUB]",
+  "nome": "SR MVP DO FUTEBOL [DUB]",
   "sigla": "SMF",
   "cor": "#3e733c",
   "cat": "Filmes",
@@ -263350,7 +263350,7 @@
  },
  {
   "num": 29262,
-  "nome": "SR. CEO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/f0f4ceb68fd33aca497bc293d02c34d2.jpg\" group-title=\"FILMES | Dramas Curtos\",EU SOU SEU SEGREDO MAIS PROFUNDO, SR. CEO [L]",
+  "nome": "SR. CEO [L]",
   "sigla": "SCL",
   "cor": "#602c7d",
   "cat": "Filmes",
@@ -263359,7 +263359,7 @@
  },
  {
   "num": 29263,
-  "nome": "SUA MULHER SE CASOU COM SEU INIMIGO [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/253293b24a93c8bbe487f2d628c13a62.jpg\" group-title=\"FILMES | Dramas Curtos\",MARECHAL, SUA MULHER SE CASOU COM SEU INIMIGO [L]",
+  "nome": "SUA MULHER SE CASOU COM SEU INIMIGO [L]",
   "sigla": "SMS",
   "cor": "#502237",
   "cat": "Filmes",
@@ -263368,7 +263368,7 @@
  },
  {
   "num": 29264,
-  "nome": "SÓ CONQUISTA [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/4082cfabf321293efd059055df13f279.jpg\" group-title=\"FILMES | Dramas Curtos\",A RAINHA NÃO AMA, SÓ CONQUISTA [DUB]",
+  "nome": "SÓ CONQUISTA [DUB]",
   "sigla": "SCD",
   "cor": "#4f6a77",
   "cat": "Filmes",
@@ -263377,8 +263377,8 @@
  },
  {
   "num": 29265,
-  "nome": "TRAIDOR [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/c235a617d7077f4161860efce00527a5.jpg\" group-title=\"FILMES | Dramas Curtos\",ADVINHA QUEM VOLTOU, TRAIDOR [DUB]",
-  "sigla": "TDT",
+  "nome": "TRAIDOR [DUB]",
+  "sigla": "TRA",
   "cor": "#47504d",
   "cat": "Filmes",
   "qual": "",
@@ -263386,7 +263386,7 @@
  },
  {
   "num": 29266,
-  "nome": "UM BEIJO! [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/783641ae96f30ecbf609ca93a636ee70.JPG\" group-title=\"FILMES | Dramas Curtos\",SENHOR, UM BEIJO! [L]",
+  "nome": "UM BEIJO! [L]",
   "sigla": "UBL",
   "cor": "#3d6d05",
   "cat": "Filmes",
@@ -263395,7 +263395,7 @@
  },
  {
   "num": 29267,
-  "nome": "VAMOS TERMINAR [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/9ac815a50ba95b82d2adf3019a82cc59.jpg\" group-title=\"FILMES | Dramas Curtos\",ESTOU GRAVIDA, VAMOS TERMINAR [L]",
+  "nome": "VAMOS TERMINAR [L]",
   "sigla": "VTL",
   "cor": "#68047f",
   "cat": "Filmes",
@@ -263404,7 +263404,7 @@
  },
  {
   "num": 29268,
-  "nome": "VINGANCA EM JOGO [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/5bda181fadd2dc98fa01d6987b4e51c0.jpg\" group-title=\"FILMES | Dramas Curtos\",HERDEIRA TROCADA, VINGANCA EM JOGO [DUB]",
+  "nome": "VINGANCA EM JOGO [DUB]",
   "sigla": "VEJ",
   "cor": "#275309",
   "cat": "Filmes",
@@ -263413,7 +263413,7 @@
  },
  {
   "num": 29269,
-  "nome": "VIREI A ESPOSA DE UM BILIONARIO DONO DE FERRO VELHO [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/5420c8508bf70f84e3634a0d7829c685.jpg\" group-title=\"FILMES | Dramas Curtos\",APOS TROCAR DE MARIDO, VIREI A ESPOSA DE UM BILIONARIO DONO DE FERRO VELHO [DUB]",
+  "nome": "VIREI A ESPOSA DE UM BILIONARIO DONO DE FERRO VELHO [DUB]",
   "sigla": "VEU",
   "cor": "#536561",
   "cat": "Filmes",
@@ -263422,7 +263422,7 @@
  },
  {
   "num": 29270,
-  "nome": "VOCE ESTA ME PERDENDO [DUB]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/a599536dda54c10b383bf24d872153f4.jpg\" group-title=\"FILMES | Dramas Curtos\",AMOR, VOCE ESTA ME PERDENDO [DUB]",
+  "nome": "VOCE ESTA ME PERDENDO [DUB]",
   "sigla": "VEM",
   "cor": "#1e594a",
   "cat": "Filmes",
@@ -263431,7 +263431,7 @@
  },
  {
   "num": 29271,
-  "nome": "YET LOVED BY HIM [L]\" tvg-logo=\"http://cdn38246.radiogaucha.net:80/images/7fad98062d3c4ea243e58af8ed3c7562.jpg\" group-title=\"FILMES | Dramas Curtos\",GONE, YET LOVED BY HIM [L]",
+  "nome": "YET LOVED BY HIM [L]",
   "sigla": "YLB",
   "cor": "#313278",
   "cat": "Filmes",
