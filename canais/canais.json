@@ -1,0 +1,146 @@
+[
+ {
+  "num": 1,
+  "nome": "TV Brasil",
+  "sigla": "TVB",
+  "cor": "#0a6e3a",
+  "cat": "Públicos",
+  "qual": "HD",
+  "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8"
+ },
+ {
+  "num": 2,
+  "nome": "Canal Gov",
+  "sigla": "GOV",
+  "cor": "#1b4f9c",
+  "cat": "Públicos",
+  "qual": "HD",
+  "url": "https://canalgov-stream.ebc.com.br/index.m3u8"
+ },
+ {
+  "num": 3,
+  "nome": "TV Cultura",
+  "sigla": "CUL",
+  "cor": "#b3261e",
+  "cat": "Públicos",
+  "qual": "SD",
+  "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8"
+ },
+ {
+  "num": 4,
+  "nome": "Rede Minas",
+  "sigla": "RMG",
+  "cor": "#8a3b12",
+  "cat": "Públicos",
+  "qual": "SD",
+  "url": "http://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/chunklist_b1731072.m3u8"
+ },
+ {
+  "num": 5,
+  "nome": "TVE RS",
+  "sigla": "TVE",
+  "cor": "#1f5f7a",
+  "cat": "Públicos",
+  "qual": "HD",
+  "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8"
+ },
+ {
+  "num": 6,
+  "nome": "TV Cultura do Pará (Funtelpa)",
+  "sigla": "FTP",
+  "cor": "#2e6b3a",
+  "cat": "Públicos",
+  "qual": "HD",
+  "url": "http://www.portalcultura.com.br/playerhtml/funtelpa/tv_funtelpa/playlist.m3u8"
+ },
+ {
+  "num": 7,
+  "nome": "Canal Educação",
+  "sigla": "EDU",
+  "cor": "#6a3d9a",
+  "cat": "Educativos",
+  "qual": "HD",
+  "url": "https://canaleducacao-stream.ebc.com.br/index.m3u8"
+ },
+ {
+  "num": 8,
+  "nome": "Unisul TV",
+  "sigla": "UNI",
+  "cor": "#134e8f",
+  "cat": "Educativos",
+  "qual": "HD",
+  "url": "http://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8"
+ },
+ {
+  "num": 9,
+  "nome": "TV UFOP",
+  "sigla": "UFO",
+  "cor": "#7a1f3d",
+  "cat": "Educativos",
+  "qual": "HD",
+  "url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
+ },
+ {
+  "num": 10,
+  "nome": "SBT News",
+  "sigla": "SBN",
+  "cor": "#a31515",
+  "cat": "Notícias",
+  "qual": "HD",
+  "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
+ },
+ {
+  "num": 11,
+  "nome": "TV Câmara",
+  "sigla": "CAM",
+  "cor": "#0b4a6f",
+  "cat": "Legislativos",
+  "qual": "HD",
+  "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
+ },
+ {
+  "num": 12,
+  "nome": "Amazon Sat",
+  "sigla": "AMZ",
+  "cor": "#1d6b2f",
+  "cat": "Regionais",
+  "qual": "HD",
+  "url": "http://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
+ },
+ {
+  "num": 13,
+  "nome": "TV Paraná Turismo",
+  "sigla": "PRT",
+  "cor": "#0f5a5a",
+  "cat": "Regionais",
+  "qual": "HD",
+  "url": "http://200.189.113.201/hls/tve.m3u8"
+ },
+ {
+  "num": 14,
+  "nome": "Cultura Fast",
+  "sigla": "CFA",
+  "cor": "#9c2b2b",
+  "cat": "Variedades",
+  "qual": "HD",
+  "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8"
+ },
+ {
+  "num": 15,
+  "nome": "MyTime Movie Network",
+  "sigla": "MTM",
+  "cor": "#5b2a86",
+  "cat": "Variedades",
+  "qual": "SD",
+  "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist480p.m3u8"
+ },
+ {
+  "num": 16,
+  "nome": "FIFA+",
+  "sigla": "FIF",
+  "cor": "#154a8a",
+  "cat": "Variedades",
+  "qual": "HD",
+  "url": "https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8"
+ }
+]

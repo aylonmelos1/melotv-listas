@@ -1,0 +1,1100 @@
+[
+  {
+    "num": 1,
+    "nome": "TV Brasil",
+    "sigla": "TVB",
+    "cor": "#0a6e3a",
+    "cat": "Públicos",
+    "qual": "HD",
+    "url": "https://tvbrasil-stream.ebc.com.br/index.m3u8"
+  },
+  {
+    "num": 2,
+    "nome": "Canal Gov",
+    "sigla": "GOV",
+    "cor": "#1b4f9c",
+    "cat": "Públicos",
+    "qual": "HD",
+    "url": "https://canalgov-stream.ebc.com.br/index.m3u8"
+  },
+  {
+    "num": 3,
+    "nome": "TV Cultura",
+    "sigla": "CUL",
+    "cor": "#b3261e",
+    "cat": "Públicos",
+    "qual": "SD",
+    "url": "https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8"
+  },
+  {
+    "num": 4,
+    "nome": "Rede Minas",
+    "sigla": "RMG",
+    "cor": "#8a3b12",
+    "cat": "Públicos",
+    "qual": "SD",
+    "url": "http://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/chunklist_b1731072.m3u8"
+  },
+  {
+    "num": 5,
+    "nome": "TVE RS",
+    "sigla": "TVE",
+    "cor": "#1f5f7a",
+    "cat": "Públicos",
+    "qual": "HD",
+    "url": "http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8"
+  },
+  {
+    "num": 6,
+    "nome": "TV Cultura do Pará (Funtelpa)",
+    "sigla": "FTP",
+    "cor": "#2e6b3a",
+    "cat": "Públicos",
+    "qual": "HD",
+    "url": "http://www.portalcultura.com.br/playerhtml/funtelpa/tv_funtelpa/playlist.m3u8"
+  },
+  {
+    "num": 7,
+    "nome": "Canal Educação",
+    "sigla": "EDU",
+    "cor": "#6a3d9a",
+    "cat": "Educativos",
+    "qual": "HD",
+    "url": "https://canaleducacao-stream.ebc.com.br/index.m3u8"
+  },
+  {
+    "num": 8,
+    "nome": "Unisul TV",
+    "sigla": "UNI",
+    "cor": "#134e8f",
+    "cat": "Educativos",
+    "qual": "HD",
+    "url": "http://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8"
+  },
+  {
+    "num": 9,
+    "nome": "TV UFOP",
+    "sigla": "UFO",
+    "cor": "#7a1f3d",
+    "cat": "Educativos",
+    "qual": "HD",
+    "url": "https://app.tvufop.com.br/hls/tvufop.m3u8"
+  },
+  {
+    "num": 10,
+    "nome": "SBT News",
+    "sigla": "SBN",
+    "cor": "#a31515",
+    "cat": "Notícias",
+    "qual": "HD",
+    "url": "https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8"
+  },
+  {
+    "num": 11,
+    "nome": "TV Câmara",
+    "sigla": "CAM",
+    "cor": "#0b4a6f",
+    "cat": "Legislativos",
+    "qual": "HD",
+    "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
+  },
+  {
+    "num": 12,
+    "nome": "Amazon Sat",
+    "sigla": "AMZ",
+    "cor": "#1d6b2f",
+    "cat": "Regionais",
+    "qual": "HD",
+    "url": "http://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
+  },
+  {
+    "num": 13,
+    "nome": "TV Paraná Turismo",
+    "sigla": "PRT",
+    "cor": "#0f5a5a",
+    "cat": "Regionais",
+    "qual": "HD",
+    "url": "http://200.189.113.201/hls/tve.m3u8"
+  },
+  {
+    "num": 14,
+    "nome": "Cultura Fast",
+    "sigla": "CFA",
+    "cor": "#9c2b2b",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8"
+  },
+  {
+    "num": 15,
+    "nome": "MyTime Movie Network",
+    "sigla": "MTM",
+    "cor": "#5b2a86",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "https://appletree-mytime-samsungbrazil.amagi.tv/playlist480p.m3u8"
+  },
+  {
+    "num": 16,
+    "nome": "FIFA+",
+    "sigla": "FIF",
+    "cor": "#154a8a",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8"
+  },
+  {
+    "num": 17,
+    "nome": "Aratu On (1080p)",
+    "sigla": "AOP",
+    "cor": "#3a194d",
+    "cat": "Notícias",
+    "qual": "HD",
+    "url": "https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8"
+  },
+  {
+    "num": 18,
+    "nome": "Canal 38 (720p)",
+    "sigla": "CAN",
+    "cor": "#5e1768",
+    "cat": "Notícias",
+    "qual": "HD",
+    "url": "https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8"
+  },
+  {
+    "num": 19,
+    "nome": "J3NEWS TV",
+    "sigla": "JNE",
+    "cor": "#1a6c14",
+    "cat": "Notícias",
+    "qual": "HD",
+    "url": "https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8"
+  },
+  {
+    "num": 20,
+    "nome": "Plena TV (720p)",
+    "sigla": "PLE",
+    "cor": "#116202",
+    "cat": "Notícias",
+    "qual": "HD",
+    "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8"
+  },
+  {
+    "num": 21,
+    "nome": "STZ TV (1080p)",
+    "sigla": "STZ",
+    "cor": "#307d4a",
+    "cat": "Notícias",
+    "qual": "HD",
+    "url": "https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8"
+  },
+  {
+    "num": 22,
+    "nome": "Fonte TV",
+    "sigla": "FON",
+    "cor": "#2b3c06",
+    "cat": "Religiosos",
+    "qual": "HD",
+    "url": "https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8"
+  },
+  {
+    "num": 23,
+    "nome": "Novo Tempo (720p)",
+    "sigla": "NTP",
+    "cor": "#3e6b35",
+    "cat": "Religiosos",
+    "qual": "HD",
+    "url": "http://186.219.52.187/novo_tempo/index.m3u8"
+  },
+  {
+    "num": 24,
+    "nome": "Plenitude TV (1080p)",
+    "sigla": "PLE",
+    "cor": "#242228",
+    "cat": "Religiosos",
+    "qual": "HD",
+    "url": "https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8"
+  },
+  {
+    "num": 25,
+    "nome": "Rede Gospel (1080p)",
+    "sigla": "RED",
+    "cor": "#721421",
+    "cat": "Religiosos",
+    "qual": "HD",
+    "url": "https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8"
+  },
+  {
+    "num": 26,
+    "nome": "Rede Seculo 21 (720p)",
+    "sigla": "RED",
+    "cor": "#490a79",
+    "cat": "Religiosos",
+    "qual": "HD",
+    "url": "http://186.219.52.187/seculo21/index.m3u8"
+  },
+  {
+    "num": 27,
+    "nome": "Rede Vida (720p)",
+    "sigla": "RED",
+    "cor": "#15125a",
+    "cat": "Religiosos",
+    "qual": "HD",
+    "url": "http://46.151.196.223:14244"
+  },
+  {
+    "num": 28,
+    "nome": "RIT TV (1080p)",
+    "sigla": "RIT",
+    "cor": "#5e2656",
+    "cat": "Religiosos",
+    "qual": "HD",
+    "url": "https://acesso.ecast.site:3648/live/ritlive.m3u8"
+  },
+  {
+    "num": 29,
+    "nome": "TV Pai Eterno (720p)",
+    "sigla": "PEP",
+    "cor": "#425505",
+    "cat": "Religiosos",
+    "qual": "SD",
+    "url": "http://186.219.52.187/pai_eterno/index.m3u8"
+  },
+  {
+    "num": 30,
+    "nome": "Way TV (1080p)",
+    "sigla": "WAY",
+    "cor": "#076802",
+    "cat": "Religiosos",
+    "qual": "HD",
+    "url": "https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8"
+  },
+  {
+    "num": 31,
+    "nome": "Canal Futura (720p)",
+    "sigla": "CAN",
+    "cor": "#1a766f",
+    "cat": "Educativos",
+    "qual": "HD",
+    "url": "http://170.83.16.50/FUTURA/index.m3u8"
+  },
+  {
+    "num": 32,
+    "nome": "Pluto TV Misterios",
+    "sigla": "PLU",
+    "cor": "#424524",
+    "cat": "Educativos",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8"
+  },
+  {
+    "num": 33,
+    "nome": "Pluto TV Natureza",
+    "sigla": "PLU",
+    "cor": "#047b63",
+    "cat": "Educativos",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8"
+  },
+  {
+    "num": 34,
+    "nome": "Pluto TV Vida Real",
+    "sigla": "PVR",
+    "cor": "#267a6b",
+    "cat": "Educativos",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8"
+  },
+  {
+    "num": 35,
+    "nome": "Pronto-socorro: Historias De Emergencia",
+    "sigla": "PSH",
+    "cor": "#474a5b",
+    "cat": "Educativos",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8"
+  },
+  {
+    "num": 36,
+    "nome": "+MaisUm (720p)",
+    "sigla": "MAI",
+    "cor": "#764671",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://stream.ichibansys.com:3230/hybrid/play.m3u8"
+  },
+  {
+    "num": 37,
+    "nome": "Adesso TV (720p)",
+    "sigla": "ADE",
+    "cor": "#0b3909",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8"
+  },
+  {
+    "num": 38,
+    "nome": "Araruna TV (614p)",
+    "sigla": "ARA",
+    "cor": "#455439",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8"
+  },
+  {
+    "num": 39,
+    "nome": "Blitstv",
+    "sigla": "BLI",
+    "cor": "#315b22",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8"
+  },
+  {
+    "num": 40,
+    "nome": "Canal Sete (1080p)",
+    "sigla": "CAN",
+    "cor": "#0d5209",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8"
+  },
+  {
+    "num": 41,
+    "nome": "Chroma TV (480p)",
+    "sigla": "CHR",
+    "cor": "#461f7f",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8"
+  },
+  {
+    "num": 42,
+    "nome": "Conecta Mais TV (720p)",
+    "sigla": "CMP",
+    "cor": "#110e20",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8"
+  },
+  {
+    "num": 43,
+    "nome": "ConecTV Brasil (720p)",
+    "sigla": "CON",
+    "cor": "#395a76",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8"
+  },
+  {
+    "num": 44,
+    "nome": "EUTV (1080p)",
+    "sigla": "EUT",
+    "cor": "#100714",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://srt01.logicahost.com.br/kc_eutv/index.m3u8"
+  },
+  {
+    "num": 45,
+    "nome": "Loading (720p)",
+    "sigla": "LOA",
+    "cor": "#6d255a",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8"
+  },
+  {
+    "num": 46,
+    "nome": "NTV (Brazil) (720p)",
+    "sigla": "NTV",
+    "cor": "#424667",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8"
+  },
+  {
+    "num": 47,
+    "nome": "O Dia TV (450p)",
+    "sigla": "ODP",
+    "cor": "#4c5311",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8"
+  },
+  {
+    "num": 48,
+    "nome": "Petlovers TV (720p)",
+    "sigla": "PET",
+    "cor": "#3d4402",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8"
+  },
+  {
+    "num": 49,
+    "nome": "Pluto TV Animais",
+    "sigla": "PLU",
+    "cor": "#537e4f",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8"
+  },
+  {
+    "num": 50,
+    "nome": "Pluto TV Canal UOL (720p)",
+    "sigla": "PUP",
+    "cor": "#1d065f",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8"
+  },
+  {
+    "num": 51,
+    "nome": "Pluto TV Cozinha",
+    "sigla": "PLU",
+    "cor": "#083153",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8"
+  },
+  {
+    "num": 52,
+    "nome": "Pluto TV Desenhos Classicos",
+    "sigla": "PDC",
+    "cor": "#7b6527",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8"
+  },
+  {
+    "num": 53,
+    "nome": "Pluto TV Investigacao",
+    "sigla": "PLU",
+    "cor": "#772347",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8"
+  },
+  {
+    "num": 54,
+    "nome": "Pluto TV KFOOD",
+    "sigla": "PLU",
+    "cor": "#171b4a",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8"
+  },
+  {
+    "num": 55,
+    "nome": "Pluto TV Negocio Fechado",
+    "sigla": "PNF",
+    "cor": "#120263",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8"
+  },
+  {
+    "num": 56,
+    "nome": "Pluto TV Policial",
+    "sigla": "PLU",
+    "cor": "#064f14",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8"
+  },
+  {
+    "num": 57,
+    "nome": "Pluto TV Retro",
+    "sigla": "PLU",
+    "cor": "#252b35",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8"
+  },
+  {
+    "num": 58,
+    "nome": "Pluto TV Turbo",
+    "sigla": "PLU",
+    "cor": "#79116f",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8"
+  },
+  {
+    "num": 59,
+    "nome": "Pluto TV Viagens",
+    "sigla": "PLU",
+    "cor": "#577300",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8"
+  },
+  {
+    "num": 60,
+    "nome": "Porto Canal (720p)",
+    "sigla": "POR",
+    "cor": "#4e763a",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8"
+  },
+  {
+    "num": 61,
+    "nome": "Primer TV (1080p)",
+    "sigla": "PRI",
+    "cor": "#1b5a24",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "http://200.194.238.229:8383/live/primer/playlist.m3u8"
+  },
+  {
+    "num": 62,
+    "nome": "RBATV (720p)",
+    "sigla": "RBA",
+    "cor": "#1b2f6e",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8"
+  },
+  {
+    "num": 63,
+    "nome": "Rede Brasil (1080p)",
+    "sigla": "RED",
+    "cor": "#3b6b26",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://redebrasil.nuvemplay.live/hls/stream.m3u8"
+  },
+  {
+    "num": 64,
+    "nome": "TV Aldeia (720p)",
+    "sigla": "TVA",
+    "cor": "#22091c",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8"
+  },
+  {
+    "num": 65,
+    "nome": "TV Alianca Catarinense (720p)",
+    "sigla": "ACP",
+    "cor": "#331023",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8"
+  },
+  {
+    "num": 66,
+    "nome": "TV BRICS Portuguese (1080p)",
+    "sigla": "BPP",
+    "cor": "#08492f",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8"
+  },
+  {
+    "num": 67,
+    "nome": "TV GRANDE NATAL HDTV BRASIL (1080p)",
+    "sigla": "GNH",
+    "cor": "#09340f",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8"
+  },
+  {
+    "num": 68,
+    "nome": "TV Mais Marica (1080p)",
+    "sigla": "MMP",
+    "cor": "#5a491c",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8"
+  },
+  {
+    "num": 69,
+    "nome": "TV Parana Turismo (720p) [Not 24/7]",
+    "sigla": "PTP",
+    "cor": "#0c515e",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "http://200.189.113.201/hls/tve.m3u8"
+  },
+  {
+    "num": 70,
+    "nome": "TV Petropolis (720p)",
+    "sigla": "TVP",
+    "cor": "#2c696f",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8"
+  },
+  {
+    "num": 71,
+    "nome": "TV Show Fortaleza (720p)",
+    "sigla": "SFP",
+    "cor": "#18226e",
+    "cat": "Variedades",
+    "qual": "HD",
+    "url": "https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8"
+  },
+  {
+    "num": 72,
+    "nome": "TV Vicosa (480p)",
+    "sigla": "TVV",
+    "cor": "#3b2344",
+    "cat": "Variedades",
+    "qual": "SD",
+    "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8"
+  },
+  {
+    "num": 73,
+    "nome": "Pluto TV Esportes",
+    "sigla": "PLU",
+    "cor": "#3d3c4d",
+    "cat": "Esportes",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8"
+  },
+  {
+    "num": 74,
+    "nome": "KpopTV Play (720p)",
+    "sigla": "KPP",
+    "cor": "#453070",
+    "cat": "Música",
+    "qual": "HD",
+    "url": "https://live.kpoptv.top/cdn/index.m3u8"
+  },
+  {
+    "num": 75,
+    "nome": "Lamore Rock Show WebTV (720p)",
+    "sigla": "LRS",
+    "cor": "#6c2915",
+    "cat": "Música",
+    "qual": "HD",
+    "url": "https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8"
+  },
+  {
+    "num": 76,
+    "nome": "Pluto TV Shows por Stingray (720p)",
+    "sigla": "PSP",
+    "cor": "#424d65",
+    "cat": "Música",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8"
+  },
+  {
+    "num": 77,
+    "nome": "RFPtv (360p)",
+    "sigla": "RFP",
+    "cor": "#077d01",
+    "cat": "Música",
+    "qual": "SD",
+    "url": "https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8"
+  },
+  {
+    "num": 78,
+    "nome": "DumDum (720p)",
+    "sigla": "DUM",
+    "cor": "#723b77",
+    "cat": "Infantil",
+    "qual": "SD",
+    "url": "http://186.219.52.187/zoomoo/index.m3u8"
+  },
+  {
+    "num": 79,
+    "nome": "O Reino Infantil",
+    "sigla": "ORI",
+    "cor": "#4c676c",
+    "cat": "Infantil",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8"
+  },
+  {
+    "num": 80,
+    "nome": "Oggy e as Baratas Tontas",
+    "sigla": "OEA",
+    "cor": "#6f2b19",
+    "cat": "Infantil",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8"
+  },
+  {
+    "num": 81,
+    "nome": "Pluto TV Junior",
+    "sigla": "PLU",
+    "cor": "#126d08",
+    "cat": "Infantil",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8"
+  },
+  {
+    "num": 82,
+    "nome": "Pluto TV Kids",
+    "sigla": "PLU",
+    "cor": "#0e655a",
+    "cat": "Infantil",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8"
+  },
+  {
+    "num": 83,
+    "nome": "Pluto TV Kids Club",
+    "sigla": "PKC",
+    "cor": "#504838",
+    "cat": "Infantil",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8"
+  },
+  {
+    "num": 84,
+    "nome": "Pluto TV Bang Bang",
+    "sigla": "PBB",
+    "cor": "#7e1d78",
+    "cat": "Filmes",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8"
+  },
+  {
+    "num": 85,
+    "nome": "Pluto TV Cine Classicos",
+    "sigla": "PCC",
+    "cor": "#323b76",
+    "cat": "Filmes",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8"
+  },
+  {
+    "num": 86,
+    "nome": "Pluto TV Cine Comedia (United States) BR",
+    "sigla": "PCC",
+    "cor": "#35400e",
+    "cat": "Filmes",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8"
+  },
+  {
+    "num": 87,
+    "nome": "Pluto TV Cine Inspiracao",
+    "sigla": "PCI",
+    "cor": "#1d174c",
+    "cat": "Filmes",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8"
+  },
+  {
+    "num": 88,
+    "nome": "Pluto TV Cine Romance",
+    "sigla": "PCR",
+    "cor": "#411120",
+    "cat": "Filmes",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8"
+  },
+  {
+    "num": 89,
+    "nome": "Pluto TV Cine Sucessos",
+    "sigla": "PCS",
+    "cor": "#485f62",
+    "cat": "Filmes",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8"
+  },
+  {
+    "num": 90,
+    "nome": "Pluto TV Ficcao Cientifica",
+    "sigla": "PFC",
+    "cor": "#6f4c00",
+    "cat": "Filmes",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8"
+  },
+  {
+    "num": 91,
+    "nome": "Pluto TV Filmes Acao",
+    "sigla": "PFA",
+    "cor": "#374e32",
+    "cat": "Filmes",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8"
+  },
+  {
+    "num": 92,
+    "nome": "Pluto TV Filmes Aventura",
+    "sigla": "PFA",
+    "cor": "#706007",
+    "cat": "Filmes",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8"
+  },
+  {
+    "num": 93,
+    "nome": "Pluto TV Filmes de Luta",
+    "sigla": "PFD",
+    "cor": "#605901",
+    "cat": "Filmes",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8"
+  },
+  {
+    "num": 94,
+    "nome": "Pluto TV Filmes Nacionais",
+    "sigla": "PFN",
+    "cor": "#177f0e",
+    "cat": "Filmes",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8"
+  },
+  {
+    "num": 95,
+    "nome": "Pluto TV Netmovies",
+    "sigla": "PLU",
+    "cor": "#495351",
+    "cat": "Filmes",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8"
+  },
+  {
+    "num": 96,
+    "nome": "Pluto TV Terror Trash",
+    "sigla": "PTT",
+    "cor": "#343347",
+    "cat": "Filmes",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8"
+  },
+  {
+    "num": 97,
+    "nome": "TV Camara (Brazil) (1080p)",
+    "sigla": "TVC",
+    "cor": "#22757f",
+    "cat": "Legislativos",
+    "qual": "HD",
+    "url": "https://stream3.camara.gov.br/tv1/manifest.m3u8"
+  },
+  {
+    "num": 98,
+    "nome": "Amazon Sat (1080p)",
+    "sigla": "ASP",
+    "cor": "#425e6f",
+    "cat": "Outros",
+    "qual": "HD",
+    "url": "https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8"
+  },
+  {
+    "num": 99,
+    "nome": "Canal 25 Jundiai (404p) [Not 24/7]",
+    "sigla": "JPN",
+    "cor": "#00314a",
+    "cat": "Outros",
+    "qual": "SD",
+    "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
+  },
+  {
+    "num": 100,
+    "nome": "Canal do Boi (720p)",
+    "sigla": "DBP",
+    "cor": "#43017a",
+    "cat": "Outros",
+    "qual": "HD",
+    "url": "http://170.83.16.50/CANAL_DO_BOI/index.m3u8"
+  },
+  {
+    "num": 101,
+    "nome": "Geekdot (720p)",
+    "sigla": "GEE",
+    "cor": "#376a4a",
+    "cat": "Outros",
+    "qual": "HD",
+    "url": "https://stream.ichibantv.com:3764/hybrid/play.m3u8"
+  },
+  {
+    "num": 102,
+    "nome": "NCIS",
+    "sigla": "NCI",
+    "cor": "#744e01",
+    "cat": "Outros",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8"
+  },
+  {
+    "num": 103,
+    "nome": "Numbers",
+    "sigla": "NUM",
+    "cor": "#65757d",
+    "cat": "Outros",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8"
+  },
+  {
+    "num": 104,
+    "nome": "One Piece BR",
+    "sigla": "OPB",
+    "cor": "#317c0d",
+    "cat": "Outros",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8"
+  },
+  {
+    "num": 105,
+    "nome": "Pluto TV Anime Acao",
+    "sigla": "PAA",
+    "cor": "#003907",
+    "cat": "Outros",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-604b79c558393100078faeef.m3u8"
+  },
+  {
+    "num": 106,
+    "nome": "Pluto TV Anime BR",
+    "sigla": "PAB",
+    "cor": "#603c20",
+    "cat": "Outros",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8"
+  },
+  {
+    "num": 107,
+    "nome": "Pluto TV Historia (United States)",
+    "sigla": "PHU",
+    "cor": "#0e4d71",
+    "cat": "Outros",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8"
+  },
+  {
+    "num": 108,
+    "nome": "Pluto TV Novelas BR",
+    "sigla": "PNB",
+    "cor": "#677c21",
+    "cat": "Outros",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8"
+  },
+  {
+    "num": 109,
+    "nome": "Pluto TV Series Acao",
+    "sigla": "PSA",
+    "cor": "#433057",
+    "cat": "Outros",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8"
+  },
+  {
+    "num": 110,
+    "nome": "Pluto TV Series Criminais",
+    "sigla": "PSC",
+    "cor": "#560c30",
+    "cat": "Outros",
+    "qual": "SD",
+    "url": "https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8"
+  },
+  {
+    "num": 111,
+    "nome": "Rede Familia (720p)",
+    "sigla": "RED",
+    "cor": "#611e25",
+    "cat": "Outros",
+    "qual": "HD",
+    "url": "http://186.219.52.187/rede_familia/index.m3u8"
+  },
+  {
+    "num": 112,
+    "nome": "Rede Meio Norte (720p)",
+    "sigla": "MNP",
+    "cor": "#346c49",
+    "cat": "Outros",
+    "qual": "HD",
+    "url": "https://maystreaming.cloudecast.com/redemeio/index.m3u8"
+  },
+  {
+    "num": 113,
+    "nome": "SIC TV (720p)",
+    "sigla": "SIC",
+    "cor": "#530b5a",
+    "cat": "Outros",
+    "qual": "HD",
+    "url": "https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8"
+  },
+  {
+    "num": 114,
+    "nome": "TV A Critica (1080p)",
+    "sigla": "ACP",
+    "cor": "#24161d",
+    "cat": "Outros",
+    "qual": "HD",
+    "url": "https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8"
+  },
+  {
+    "num": 115,
+    "nome": "TV Cancao Nova (720p)",
+    "sigla": "CNP",
+    "cor": "#3f0a26",
+    "cat": "Outros",
+    "qual": "HD",
+    "url": "http://170.83.16.50/CANCAO_NOVA/index.m3u8"
+  },
+  {
+    "num": 116,
+    "nome": "TV Clube (720p)",
+    "sigla": "TVC",
+    "cor": "#671375",
+    "cat": "Outros",
+    "qual": "HD",
+    "url": "https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8"
+  },
+  {
+    "num": 117,
+    "nome": "TV Gazeta (720p)",
+    "sigla": "TVG",
+    "cor": "#520b0b",
+    "cat": "Outros",
+    "qual": "HD",
+    "url": "http://186.219.52.187/gazeta/index.m3u8"
+  },
+  {
+    "num": 118,
+    "nome": "TV Justica (720p)",
+    "sigla": "TVJ",
+    "cor": "#1f6c1d",
+    "cat": "Outros",
+    "qual": "HD",
+    "url": "http://170.83.16.50/TV_JUSTICA/index.m3u8"
+  },
+  {
+    "num": 119,
+    "nome": "TV Senado (Brazil) (720p)",
+    "sigla": "TVS",
+    "cor": "#633603",
+    "cat": "Outros",
+    "qual": "HD",
+    "url": "http://170.83.16.50/TV_SENADO/index.m3u8"
+  },
+  {
+    "num": 120,
+    "nome": "TV Series (480p)",
+    "sigla": "TVS",
+    "cor": "#091d7f",
+    "cat": "Outros",
+    "qual": "SD",
+    "url": "https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8"
+  },
+  {
+    "num": 121,
+    "nome": "TV Vila Real (720p)",
+    "sigla": "VRP",
+    "cor": "#6e2904",
+    "cat": "Outros",
+    "qual": "HD",
+    "url": "https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8"
+  },
+  {
+    "num": 122,
+    "nome": "WooHoo (720p)",
+    "sigla": "WOO",
+    "cor": "#4b0641",
+    "cat": "Outros",
+    "qual": "HD",
+    "url": "http://170.83.16.50/WOOHOO/index.m3u8"
+  }
+]

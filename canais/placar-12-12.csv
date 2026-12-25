@@ -1,0 +1,121 @@
+num,nome,resultado,causa,detalhe,ms,prepared_ms,url
+1,TV Brasil,OK,OK,,6010,4235,https://tvbrasil-stream.ebc.com.br/index.m3u8
+2,Canal Gov,OK,OK,,6029,4255,https://canalgov-stream.ebc.com.br/index.m3u8
+3,TV Cultura,OK,OK,,10030,8117,https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+4,Rede Minas,STALL,bitrate>Wi-Fi,segmentos chegam mas player nao enche STALL,26047,2056,http://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/chunklist_b1731072.m3u8
+5,TVE RS,OK,OK,,9021,7345,http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
+6,TV Cultura do Pará (Funtelpa),TIMEOUT,bitrate>Wi-Fi,segmentos chegam mas player nao enche TIMEOUT,18034,-1,http://www.portalcultura.com.br/playerhtml/funtelpa/tv_funtelpa/playlist.m3u8
+7,Canal Educação,OK,OK,,6018,3564,https://canaleducacao-stream.ebc.com.br/index.m3u8
+8,Unisul TV,OK,OK,,7018,5076,http://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8
+9,TV UFOP,TIMEOUT,bitrate>Wi-Fi,segmentos chegam mas player nao enche TIMEOUT,18029,-1,https://app.tvufop.com.br/hls/tvufop.m3u8
+10,SBT News,OK,OK,,4026,2364,https://dai.google.com/linear/hls/event/1XSOdtQ0SH2G8OEmEfGgjQ/master.m3u8
+11,TV Câmara,ERRO_1_-1007,codec/fMP4,ERRO_1_-1007,7113,-1,https://stream3.camara.gov.br/tv1/manifest.m3u8
+12,Amazon Sat,OK,OK,,8019,5661,http://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+13,TV Paraná Turismo,TIMEOUT,bitrate>Wi-Fi,segmentos chegam mas player nao enche TIMEOUT,18032,-1,http://200.189.113.201/hls/tve.m3u8
+14,Cultura Fast,OK,OK,,6071,3990,https://fpa-gateway.tvcultura.com.br:8181/memfs/606caef0-a290-413d-9f1f-8fcdb3a73831.m3u8
+15,MyTime Movie Network,OK,OK,,4017,1493,https://appletree-mytime-samsungbrazil.amagi.tv/playlist480p.m3u8
+16,FIFA+,ERRO_1_-1004,outro erro do player,ERRO_1_-1004,758,-1,https://e3be9ac5.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctYnJfRklGQVBsdXNQb3J0dWd1ZXNlX0hMUw/playlist.m3u8
+100,Aratu On (1080p),OK,OK,,4016,2045,https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
+101,Canal 38 (720p),OK,OK,,8022,6206,https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
+102,J3NEWS TV,OK,OK,,4016,2060,https://video01.brascast.com/d92ebb4f/d92ebb4f/playlist.m3u8
+103,Plena TV (720p),OK,OK,,4016,1616,https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
+104,STZ TV (1080p),OK,OK,,3017,1046,https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
+105,Fonte TV,STALL,bitrate>Wi-Fi,segmentos chegam mas player nao enche STALL,26036,14638,https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/chunklist_w1224511652.m3u8
+106,Novo Tempo (720p),TIMEOUT,bitrate>Wi-Fi,segmentos chegam mas player nao enche TIMEOUT,18031,-1,http://186.219.52.187/novo_tempo/index.m3u8
+107,Plenitude TV (1080p),STALL,bitrate>Wi-Fi,segmentos chegam mas player nao enche STALL,26044,11077,https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
+108,Rede Gospel (1080p),OK,OK,,7021,4527,https://cdn.live.br1.jmvstream.com/w/LVW-8719/LVW8719_AcLVAxWy5J/playlist.m3u8
+109,Rede Seculo 21 (720p),OK,OK,,17026,15427,http://186.219.52.187/seculo21/index.m3u8
+110,Rede Vida (720p),OK,OK,,4017,2255,http://46.151.196.223:14244
+111,RIT TV (1080p),TIMEOUT,bitrate>Wi-Fi,segmentos chegam mas player nao enche TIMEOUT,18029,-1,https://acesso.ecast.site:3648/live/ritlive.m3u8
+112,TV Pai Eterno (720p),OK,OK,,8021,5901,http://186.219.52.187/pai_eterno/index.m3u8
+113,Way TV (1080p),STALL,bitrate>Wi-Fi,segmentos chegam mas player nao enche STALL,26049,8239,https://wayonecloud.b-cdn.net/waytv/waytv1/playlist.m3u8
+114,Canal Futura (720p),OK,OK,,19032,16687,http://170.83.16.50/FUTURA/index.m3u8
+115,Pluto TV Misterios,OK,OK,,7018,5293,https://jmp2.uk/plu-5fac52f142044f00078e2a51.m3u8
+116,Pluto TV Natureza,OK,OK,,6018,3702,https://jmp2.uk/plu-5f1213ba0ecebc00070e170f.m3u8
+117,Pluto TV Vida Real,OK,OK,,5023,3037,https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8
+118,Pronto-socorro: Historias De Emergencia,OK,OK,,6019,3471,https://jmp2.uk/plu-61bb72a7bf8c520007a8fd27.m3u8
+119,+MaisUm (720p),OK,OK,,17027,15354,https://stream.ichibansys.com:3230/hybrid/play.m3u8
+120,Adesso TV (720p),OK,OK,,9020,6575,https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
+121,Araruna TV (614p),OK,OK,,15030,12786,https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
+122,Blitstv,OK,OK,,6018,4067,https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8
+123,Canal Sete (1080p),STALL,bitrate>Wi-Fi,segmentos chegam mas player nao enche STALL,26040,7757,http://play.canalsete.com.br:1935/canalsete/xpl-c7_source/playlist.m3u8
+124,Chroma TV (480p),STALL,bitrate>Wi-Fi,segmentos chegam mas player nao enche STALL,26040,9259,https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
+125,Conecta Mais TV (720p),OK,OK,,7027,4760,https://adylnet.streampool.net/10324/live/hls/Conecta/index.m3u8
+126,ConecTV Brasil (720p),TIMEOUT,bitrate>Wi-Fi,segmentos chegam mas player nao enche TIMEOUT,18034,-1,https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
+127,EUTV (1080p),OK,OK,,13022,10790,https://srt01.logicahost.com.br/kc_eutv/index.m3u8
+128,Loading (720p),OK,OK,,6050,3569,https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
+129,NTV (Brazil) (720p),STALL,bitrate>Wi-Fi,segmentos chegam mas player nao enche STALL,26041,8123,https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
+130,O Dia TV (450p),ERRO_1_-1004,TLS,SSLHandshakeException: com.android.org.bouncycastle.jce.exception.ExtCertPathValidatorException: Coul,1116,-1,https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
+131,Petlovers TV (720p),OK,OK,,5017,2744,https://video04.logicahost.com.br/petloverstv/petloverstv/playlist.m3u8
+132,Pluto TV Animais,OK,OK,,5017,3230,https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8
+133,Pluto TV Canal UOL (720p),OK,OK,,4015,2195,https://jmp2.uk/plu-64b9370b409629000802d32b.m3u8
+134,Pluto TV Cozinha,OK,OK,,5018,2821,https://jmp2.uk/plu-5f1ef23020a5ac0007e5e8ea.m3u8
+135,Pluto TV Desenhos Classicos,OK,OK,,4015,2407,https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8
+136,Pluto TV Investigacao,OK,OK,,5025,2808,https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8
+137,Pluto TV KFOOD,OK,OK,,5017,2846,https://jmp2.uk/plu-633ee9ba83c08f00076b60a6.m3u8
+138,Pluto TV Negocio Fechado,TIMEOUT,bitrate>Wi-Fi,segmentos chegam mas player nao enche TIMEOUT,18029,-1,https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8
+139,Pluto TV Policial,OK,OK,,14029,2453,https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8
+140,Pluto TV Retro,OK,OK,,5017,3178,https://jmp2.uk/plu-5f1212ad1728050007a523b8.m3u8
+141,Pluto TV Turbo,OK,OK,,5022,2799,https://jmp2.uk/plu-6014761dfb91870008ea6463.m3u8
+142,Pluto TV Viagens,OK,OK,,5017,2568,https://jmp2.uk/plu-5f32d432d612e50007e56133.m3u8
+143,Porto Canal (720p),STALL,bitrate>Wi-Fi,segmentos chegam mas player nao enche STALL,26044,3393,https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/smil:pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
+144,Primer TV (1080p),STALL,bitrate>Wi-Fi,segmentos chegam mas player nao enche STALL,26063,12787,http://200.194.238.229:8383/live/primer/playlist.m3u8
+145,RBATV (720p),OK,OK,,11024,8799,https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
+146,Rede Brasil (1080p),OK,OK,,7018,4752,https://redebrasil.nuvemplay.live/hls/stream.m3u8
+147,TV Aldeia (720p),OK,OK,,3018,1063,https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
+148,TV Alianca Catarinense (720p),OK,OK,,7019,4446,https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
+149,TV BRICS Portuguese (1080p),OK,OK,,12023,9902,https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
+150,TV GRANDE NATAL HDTV BRASIL (1080p),OK,OK,,11028,8382,http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
+151,TV Mais Marica (1080p),TIMEOUT,bitrate>Wi-Fi,segmentos chegam mas player nao enche TIMEOUT,18030,-1,https://5cf4a2c2512a2.streamlock.net/tvmaismarica/tvmaismarica/playlist.m3u8
+152,TV Petropolis (720p),OK,OK,,11034,8994,https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
+153,TV Show Fortaleza (720p),OK,OK,,6019,4212,https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8
+154,TV Vicosa (480p),OK,OK,,9043,6977,http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
+155,Pluto TV Esportes,OK,OK,,7017,4724,https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8
+156,KpopTV Play (720p),OK,OK,,6019,3388,https://live.kpoptv.top/cdn/index.m3u8
+157,Lamore Rock Show WebTV (720p),STALL,bitrate>Wi-Fi,segmentos chegam mas player nao enche STALL,26040,16519,https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
+158,Pluto TV Shows por Stingray (720p),ERRO_1_-1007,codec/fMP4,ERRO_1_-1007,3227,-1,https://jmp2.uk/plu-604b91e0692f770007d9f33f.m3u8
+159,RFPtv (360p),OK,OK,,4012,1794,https://video03.logicahost.com.br/rfptv/rfptv/playlist.m3u8
+160,DumDum (720p),OK,OK,,5016,3097,http://186.219.52.187/zoomoo/index.m3u8
+161,O Reino Infantil,OK,OK,,6017,3579,https://jmp2.uk/plu-5f5c216df68f920007888315.m3u8
+162,Oggy e as Baratas Tontas,OK,OK,,5014,2932,https://jmp2.uk/plu-63221bafdc6e110007b50270.m3u8
+163,Pluto TV Junior,OK,OK,,6016,3484,https://jmp2.uk/plu-5f12141b146d760007934ea7.m3u8
+164,Pluto TV Kids,OK,OK,,6017,3577,https://jmp2.uk/plu-5f1214a637c6fd00079c652f.m3u8
+165,Pluto TV Kids Club,OK,OK,,6016,3897,https://jmp2.uk/plu-66c8cae7fed35b0008580ec0.m3u8
+166,Pluto TV Bang Bang,OK,OK,,6017,3662,https://jmp2.uk/plu-663b9dc7cb3ea10008f1a0ce.m3u8
+167,Pluto TV Cine Classicos,OK,OK,,5016,3129,https://jmp2.uk/plu-5fa1612a669ba0000702017b.m3u8
+168,Pluto TV Cine Comedia (United States) BR,OK,OK,,4017,2178,https://jmp2.uk/plu-5f12101f0b12f00007844c7c.m3u8
+169,Pluto TV Cine Inspiracao,OK,OK,,5018,2682,https://jmp2.uk/plu-5fa991b1f09e020007e78626.m3u8
+170,Pluto TV Cine Romance,OK,OK,,4014,2369,https://jmp2.uk/plu-5f171f988ab9780007fa95ea.m3u8
+171,Pluto TV Cine Sucessos,TIMEOUT,bitrate>Wi-Fi,segmentos chegam mas player nao enche TIMEOUT,18031,-1,https://jmp2.uk/plu-5f120e94a5714d00074576a1.m3u8
+172,Pluto TV Ficcao Cientifica,OK,OK,,4017,2043,https://jmp2.uk/plu-5fa15ad6367e170007cdd098.m3u8
+173,Pluto TV Filmes Acao,OK,OK,,4016,2066,https://jmp2.uk/plu-5f120f41b7d403000783a6d6.m3u8
+174,Pluto TV Filmes Aventura,OK,OK,,4016,2239,https://jmp2.uk/plu-66c79a4262e5510008ff68a5.m3u8
+175,Pluto TV Filmes de Luta,OK,OK,,4017,2394,https://jmp2.uk/plu-6806d62369aec5b19cd628c0.m3u8
+176,Pluto TV Filmes Nacionais,OK,OK,,5016,2674,https://jmp2.uk/plu-5f5a545d0dbf7f0007c09408.m3u8
+177,Pluto TV Netmovies,OK,OK,,4014,2350,https://jmp2.uk/plu-663b9de4f999220008230fa8.m3u8
+178,Pluto TV Terror Trash,OK,OK,,4078,2345,https://jmp2.uk/plu-66aa67493a4ad2000806d91b.m3u8
+179,Amazon Sat (1080p),OK,OK,,8019,6150,https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+180,Canal 25 Jundiai (404p) [Not 24/7],OK,OK,,9023,6215,https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
+181,Canal do Boi (720p),OK,OK,,19030,17194,http://170.83.16.50/CANAL_DO_BOI/index.m3u8
+182,Geekdot (720p),ERRO_1_-1004,TLS,SSLHandshakeException: No enabled protocols; SSLv3 is no longer supported and was filtered from the l,1609,-1,https://stream.ichibantv.com:3764/hybrid/play.m3u8
+183,NCIS,OK,OK,,6025,3721,https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
+184,Numbers,OK,OK,,5016,2594,https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8
+185,One Piece BR,OK,OK,,6018,3566,https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8
+186,Pluto TV Anime Acao,OK,OK,,6017,4076,https://jmp2.uk/plu-604b79c558393100078faeef.m3u8
+187,Pluto TV Anime BR,TIMEOUT,bitrate>Wi-Fi,segmentos chegam mas player nao enche TIMEOUT,18029,-1,https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8
+188,Pluto TV Historia (United States),OK,OK,,6017,4153,https://jmp2.uk/plu-5f1ef1a8cec6be00072a7ac9.m3u8
+189,Pluto TV Novelas BR,OK,OK,,6018,4355,https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8
+190,Pluto TV Series Acao,OK,OK,,6017,4334,https://jmp2.uk/plu-6474ab1da51cb80008bfb5f4.m3u8
+191,Pluto TV Series Criminais,OK,OK,,5015,2650,https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8
+192,Rede Familia (720p),OK,OK,,3014,1422,http://186.219.52.187/rede_familia/index.m3u8
+193,Rede Meio Norte (720p),OK,OK,,15028,12939,https://maystreaming.cloudecast.com/redemeio/index.m3u8
+194,SIC TV (720p),OK,OK,,7021,5045,https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
+195,TV A Critica (1080p),OK,OK,,11033,8475,https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
+196,TV Cancao Nova (720p),OK,OK,,14027,12093,http://170.83.16.50/CANCAO_NOVA/index.m3u8
+197,TV Clube (720p),TIMEOUT,bitrate>Wi-Fi,segmentos chegam mas player nao enche TIMEOUT,18030,-1,https://5c483b9d1019c.streamlock.net/8186/8186/playlist.m3u8
+198,TV Gazeta (720p),TIMEOUT,bitrate>Wi-Fi,segmentos chegam mas player nao enche TIMEOUT,18030,-1,http://186.219.52.187/gazeta/index.m3u8
+199,TV Justica (720p),OK,OK,,7018,5112,http://170.83.16.50/TV_JUSTICA/index.m3u8
+200,TV Senado (Brazil) (720p),OK,OK,,7026,4625,http://170.83.16.50/TV_SENADO/index.m3u8
+201,TV Series (480p),OK,OK,,4017,2283,https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
+202,TV Vila Real (720p),OK,OK,,11023,9322,https://cdn.jmvstream.com/w/LVW-10841/LVW10841_mT77z9o2cP/playlist.m3u8
+203,WooHoo (720p),STALL,bitrate>Wi-Fi,segmentos chegam mas player nao enche STALL,26040,13930,http://170.83.16.50/WOOHOO/index.m3u8

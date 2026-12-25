@@ -1,0 +1,7 @@
+ref/
+*.apk
+build/
+.gradle/
+automacao/log/
+__pycache__/
+*.pyc
