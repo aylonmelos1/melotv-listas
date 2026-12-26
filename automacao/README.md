@@ -8,7 +8,7 @@ Pipeline que mantém um repositório GitHub de listas IPTV sempre atualizado:
 | Passo | Script | O que faz |
 |-------|--------|-----------|
 | 1. Download | `atualizar.sh` | Baixa 13 listas M3U (iptv-org BR/PT, Free-TV BR, iptv-com BR, Ramys canais ×7, Ramys VOD ×2) para `canais/listas/` e `vod/listas/` |
-| 2. Teste canais | `canais/testar-tudo.py` | Deduplica (~130 mil entradas), filtra por política (redes pagas/hosts suspeitos), testa com ffprobe em 2 fases (H.264 ≤ 1080p). Gera `canais-testados.json`, `canais-testados-todos.m3u`, `canais-resultados.csv`, `relatorio-testes-*.md` |
+| 2. Teste canais | `canais/testar-tudo.py` | Testa só canais ao vivo: ignora filmes/séries (VOD), deduplica, filtra por política (redes pagas/hosts suspeitos), testa com ffprobe em 2 fases (H.264 ≤ 1080p). Gera `canais-testados.json`, `canais-testados-todos.m3u`, `canais-resultados.csv`, `relatorio-testes-*.md` |
 | 3. Teste VOD | `vod/testar-vod.py` | Deduplica filmes/séries (~32 mil títulos), testa amostra estratificada. Gera `filmes-series.m3u`, `filmes-series.json`, `relatorio-vod.md` |
 | 4. Correção | `fixar-nomes.py` | Limpa nomes malformados dos EXTINFs fonte nos arquivos gerados |
 | 5. Publicação | `atualizar.sh` | `git add` + `commit` + `push` para o remote configurado |

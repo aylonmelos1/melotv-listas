@@ -35,6 +35,7 @@ fi
 
 export PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 export LANG=C.UTF-8
+export PYTHONUNBUFFERED=1
 
 log() { echo "[$(date '+%F %T')] $*" | tee -a "$LOG"; }
 

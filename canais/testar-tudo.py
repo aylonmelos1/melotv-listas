@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
-Testa TODOS os canais das listas baixadas em canais/listas/
+Testa só os CANAIS AO VIVO das listas baixadas em canais/listas/
 (iptv-org BR/PT, Free-TV BR, Ramys Canais/BR01-04/Só-Canais).
+Filmes/séries (VOD) são ignorados aqui; quem testa VOD é vod/testar-vod.py.
 
 Regras reutilizadas de ampliar.py: filtro de pirataria/política,
 critério H.264 com altura <= 1080, 2 rodadas de ffprobe.
@@ -45,11 +46,11 @@ OUT_M3U = BASE / "canais-testados-todos.m3u"
 OUT_CSV = BASE / "canais-resultados.csv"
 RELATORIO = BASE / "relatorio-testes-2512.md"
 
-# Configuração dos testes
-WORKERS_R1 = 24
+# Configuração dos testes (poucas conexões para não saturar o Wi-Fi da casa)
+WORKERS_R1 = 6
 RW_R1_US = 10_000_000   # 10s
 TIMEOUT_R1 = 12         # s
-WORKERS_R2 = 12
+WORKERS_R2 = 4
 RW_R2_US = 20_000_000   # 20s
 TIMEOUT_R2 = 25         # s
 RETRIES_R2 = 1
@@ -121,6 +122,15 @@ def parse_m3u(path: Path) -> list:
                 ua = None
                 referer = None
     return channels
+
+
+# ===================== FILTRO VOD =====================
+def is_vod(url: str) -> bool:
+    """True para filme/série: URL /movie/ ou /series/, ou arquivo de vídeo direto."""
+    u = url.lower()
+    if "/movie/" in u or "/series/" in u:
+        return True
+    return u.split("?", 1)[0].endswith((".mp4", ".mkv", ".avi"))
 
 
 # ===================== DEDUPLICATE POR NOME =====================
@@ -245,8 +255,13 @@ def main():
         print(f"  {fonte}: {len(chs)} entradas ({arquivo})")
     print(f"\nTotal lido: {len(todos)}")
 
-    # 2. Deduplicar por nome normalizado
-    unique = dedup_por_nome(todos)
+    # 2. Tirar VOD antes do dedup (um filme não pode eliminar um canal de mesmo nome)
+    ao_vivo = [ch for ch in todos if not is_vod(ch.url)]
+    vod_ignorados = len(todos) - len(ao_vivo)
+    print(f"Filmes/séries ignorados (vod/testar-vod.py): {vod_ignorados}")
+
+    # 2b. Deduplicar por nome normalizado
+    unique = dedup_por_nome(ao_vivo)
     print(f"Após deduplicação por nome: {len(unique)}")
 
     # 3. Filtro de política (regras ampliar.py) - marca recomendados/excluídos
@@ -315,6 +330,7 @@ def main():
              f"Critério: H.264, altura <= 1080. Filtro de política conforme ampliar.py.\n")
     L.append("## Números\n")
     L.append(f"- Lidos das 10 listas: **{len(todos)}**")
+    L.append(f"- Filmes/séries ignorados (testados em vod/testar-vod.py): **{vod_ignorados}**")
     L.append(f"- Únicos após deduplicação por nome: **{len(unique)}**")
     L.append(f"- Excluídos por política (não testados como recomendados): **{len(excluidos)}**")
     L.append(f"- Aprovados na fase 1: **{len(passou1)}**")
