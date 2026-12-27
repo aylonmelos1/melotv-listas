@@ -1,0 +1,137 @@
+[
+ {
+  "num": 1,
+  "nome": "[24H] FRIENDS",
+  "sigla": "HFR",
+  "cor": "#092d5b",
+  "cat": "Variedades",
+  "qual": "SD",
+  "url": "http://airloo.click:8880/20264972071740/185660543698/956413"
+ },
+ {
+  "num": 2,
+  "nome": "[24H] THE BIG BANG THEORY",
+  "sigla": "HBB",
+  "cor": "#394c62",
+  "cat": "Variedades",
+  "qual": "SD",
+  "url": "http://airloo.click:8880/20264972071740/185660543698/956402"
+ },
+ {
+  "num": 3,
+  "nome": "[24H] DOIS HOMENS E MEIO",
+  "sigla": "HDH",
+  "cor": "#4c5468",
+  "cat": "Variedades",
+  "qual": "SD",
+  "url": "http://airloo.click:8880/20264972071740/185660543698/956403"
+ },
+ {
+  "num": 4,
+  "nome": "[24H] MR. BEAN",
+  "sigla": "HMB",
+  "cor": "#2f640e",
+  "cat": "Variedades",
+  "qual": "SD",
+  "url": "http://airloo.click:8880/20264972071740/185660543698/956374"
+ },
+ {
+  "num": 5,
+  "nome": "24H-CHAVES",
+  "sigla": "HCH",
+  "cor": "#2b0915",
+  "cat": "Variedades",
+  "qual": "SD",
+  "url": "http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300127.m3u8"
+ },
+ {
+  "num": 6,
+  "nome": "24H-SOUTH PARK",
+  "sigla": "HSP",
+  "cor": "#784d7f",
+  "cat": "Variedades",
+  "qual": "SD",
+  "url": "http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300245.m3u8"
+ },
+ {
+  "num": 7,
+  "nome": "[24H] AMERICAN DAD!",
+  "sigla": "HAD",
+  "cor": "#6b7f12",
+  "cat": "Variedades",
+  "qual": "SD",
+  "url": "http://airloo.click:8880/20264972071740/185660543698/956358"
+ },
+ {
+  "num": 8,
+  "nome": "BOBS BURGERS 02",
+  "sigla": "BOB",
+  "cor": "#710737",
+  "cat": "Variedades",
+  "qual": "SD",
+  "url": "http://feliznatalxp.live:80/3llohwk4g9/kwf099q30o/1169293.ts"
+ },
+ {
+  "num": 9,
+  "nome": "24H-RICK E MORTY 2 TEMPORADA",
+  "sigla": "HRE",
+  "cor": "#2a056b",
+  "cat": "Variedades",
+  "qual": "HD",
+  "url": "http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300218.m3u8"
+ },
+ {
+  "num": 10,
+  "nome": "Nickelodeon iCarly",
+  "sigla": "NIC",
+  "cor": "#5c331a",
+  "cat": "Variedades",
+  "qual": "SD",
+  "url": "https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/620ff0a01f9e8700076c6f9d/master.m3u8?jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjJkYTQyZmUwLTQ4ZmEtNGMyMy04YmI2LTZjMzczMWFlNzljOSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiIxYjU1ZjcyNC0wMWE1LTExZjItYTA1OC1lMjFlYzlhNTFmNmIiLCJjbGllbnRJUCI6IjIwMC42OC4xMjguODMiLCJjaXR5IjoiQ2hpaHVhaHVhIiwicG9zdGFsQ29kZSI6IjMxMjE1IiwiY291bnRyeSI6Ik1YIiwiZG1hIjowLCJhY3RpdmVSZWdpb24iOiJWRSIsImRldmljZUxhdCI6MjguNjI5OTk5MTYwNzY2NiwiZGV2aWNlTG9uIjotMTA2LjExMDAwMDYxMDM1MTU2LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMjIuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI5LjIwLjAtODkyNTgyOTAyNjQ4Mzg1MTVlMjY0ZjViMDUxYjdjMTYwMmE1ODQ4MiIsImNsaWVudElEIjoiMDczMzQ1MmYtNjdlMi00ZThkLTliZGMtZjRjYjUzNjc4YjkxIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkFtZXJpY2EvQ2hpaHVhaHVhIiwic2VydmVyU2lkZUFkcyI6ZmFsc2UsImUyZUJlYWNvbnMiOmZhbHNlLCJmZWF0dXJlcyI6eyJtdWx0aVBvZEFkcyI6eyJjb2hvcnQiOiIiLCJlbmFibGVkIjp0cnVlfSwic3RpdGNoZXJEYXNoTmciOnsiaml0UGFjayI6InJlcGFja0ppdCxkZWNyeXB0In0sInN0aXRjaGVySGxzTmciOnsiZGVtdXhlZEF1ZGlvIjoiaml0In0sInN0aXRjaGVySGxzTmdWbGwiOnsiZW5hYmxlZCI6dHJ1ZX0sInN0aXRjaGVySGxzTmdWb2QiOnsiZW5hYmxlZCI6dHJ1ZX19LCJmbXNQYXJhbXMiOnsiZndWY0lEMiI6IjA3MzM0NTJmLTY3ZTItNGU4ZC05YmRjLWY0Y2I1MzY3OGI5MSIsImZ3VmNJRDJDb3BwYSI6IjA3MzM0NTJmLTY3ZTItNGU4ZC05YmRjLWY0Y2I1MzY3OGI5MSIsImN1c3RvbVBhcmFtcyI6eyJmbXNfbGl2ZXJhbXBfaWRsIjoiIiwiZm1zX2VtYWlsaGFzaCI6IiIsImZtc19zdWJzY3JpYmVyaWQiOiIiLCJmbXNfaWZhIjoiIiwiZm1zX2lkZnYiOiIiLCJmbXNfdXNlcmlkIjoiMDczMzQ1MmYtNjdlMi00ZThkLTliZGMtZjRjYjUzNjc4YjkxIiwiZm1zX3ZjaWQydHlwZSI6InVzZXJpZCIsImZtc19yYW1wX2lkIjoiIiwiZm1zX2hoX3JhbXBfaWQiOiIiLCJmbXNfYmlkaWR0eXBlIjoiMTA0NSIsIl9md18zUF9VSUQiOiJJREw6QWxNWl9pSnlpbFlHWkJYbXp2U0hTYWxTZWJKQVJfenpObm5iZGJiZlAxQWlKQ3MyczFpdUxOQXRUMDBMbWRZdklCRVFRQVJpYmJjeV81T2hweFZBSTJtUnlwM0g4NFZ1cWFwRTdHVjZtYmZxZk1aTE9ESWlvR2I5X0lZSnZlQjhDSVJMV0kzODAwUTJ0VW9IdmxNRXIxV1ZXeWZHdXFUNFBnamFhRjZMVW9sUnVVakxjdVNJekI3Y3BhY2hMZC1PVGFjWTJuTUtXTkt4c0JMN1ZkUS0tYTFhb2l6X1ZHVGlvMW9xUlgtRGprZlhDM2ZTTVNKV3ZqYkZPeTdTa3RLY2hncDREOFZRRi1VUHVRbzNSWkdXNVpxTTQ5eGV2Vi1Md21INmZ4X3VwSzFITTVrZFF2MTI3azVPLXNkUjBXTTJXeE9uQXYyTWpETVZpWE9wTExCMy0yWjBFaGlxY2djUnRaRmtZU25uVFEiLCJmbXNfcnVsZWlkIjoiMTAwMjAsMTAwMjMsMTAwMDAsMTAwMDksMTAwMTMsMTAwMTQsMTAwMTYsMTAwMTUsMTAwMjEsMTAwMjIifX0sInNlc3Npb25TdGFydFRpbWUiOjE3OTgzNDE5MDQxNzUsImlzcyI6ImJvb3QucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpWRTpNRGN6TXpRMU1tWXROamRsTWkwMFpUaGtMVGxpWkdNdFpqUmpZalV6TmpjNFlqa3giLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzk4NDI4MzA0LCJpYXQiOjE3OTgzNDE5MDQsImp0aSI6IjQyZDY4NzkzLThiZGUtNDIyMS1hMjEzLTA0ODhjOWZhNWJiZCJ9.8BEOYDPC0kS66bzWv3k5-NzET3sqi7xSWOhAs6Zf9hg&includeExtendedEvents=true"
+ },
+ {
+  "num": 11,
+  "nome": "[24H] TODO MUNDO ODEIA O CHRIS",
+  "sigla": "HTM",
+  "cor": "#60497e",
+  "cat": "Variedades",
+  "qual": "SD",
+  "url": "http://airloo.click:8880/20264972071740/185660543698/956401"
+ },
+ {
+  "num": 12,
+  "nome": "[24H] UM MALUCO NO PEDAÇO",
+  "sigla": "HUM",
+  "cor": "#197602",
+  "cat": "Variedades",
+  "qual": "SD",
+  "url": "http://airloo.click:8880/20264972071740/185660543698/956405"
+ },
+ {
+  "num": 13,
+  "nome": "24H-EU A PATROA E AS CRIANCAS S01",
+  "sigla": "HEP",
+  "cor": "#267821",
+  "cat": "Variedades",
+  "qual": "HD",
+  "url": "http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300181.m3u8"
+ },
+ {
+  "num": 14,
+  "nome": "[24H] OS SIMPSONS",
+  "sigla": "HOS",
+  "cor": "#2d2d79",
+  "cat": "Variedades",
+  "qual": "SD",
+  "url": "http://airloo.click:8880/20264972071740/185660543698/956326"
+ },
+ {
+  "num": 15,
+  "nome": "24H-CHAPOLIN",
+  "sigla": "HCH",
+  "cor": "#18335f",
+  "cat": "Variedades",
+  "qual": "HD",
+  "url": "http://celoricdn.online:80/live/Lucas1234/Lucas1234/2300125.m3u8"
+ }
+]

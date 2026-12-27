@@ -70,6 +70,12 @@ baixar "$RAMYS/S%C3%B3-Canais.m3u8"                                  "$ROOT/cana
 baixar "$RAMYS/S%C3%B3-Canais%20(2).m3u8"                            "$ROOT/canais/listas/ramys-so-canais2.m3u8"
 baixar "$RAMYS/Filmes-Series.m3u8"                                   "$ROOT/vod/listas/ramys-filmes-series.m3u8"
 baixar "$RAMYS/Filmes-Series-2.m3u8"                                 "$ROOT/vod/listas/ramys-filmes-series2.m3u8"
+# fontes extras de canais temáticos/sitcoms (para sitcoms.py)
+baixar "https://raw.githubusercontent.com/BERSOC/tv/main/Canales%2024-7.m3u" "$ROOT/canais/listas/bersoc-247.m3u"
+baixar "https://iptv-org.github.io/iptv/categories/comedy.m3u"        "$ROOT/canais/listas/iptvorg-comedy.m3u"
+baixar "https://raw.githubusercontent.com/arazi001/iptv/main/index10.m3u" "$ROOT/canais/listas/arazi-sitcoms.m3u"
+baixar "https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist/categories/series.m3u" "$ROOT/canais/listas/streamline-series.m3u"
+baixar "https://raw.githubusercontent.com/streamline-iptv/iptv-playlists/dist/categories/comedy.m3u" "$ROOT/canais/listas/streamline-comedy.m3u"
 
 if [ "$SO_LISTAS" -eq 0 ]; then
     # ---------- 2. Testar canais ----------
