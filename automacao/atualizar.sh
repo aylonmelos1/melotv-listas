@@ -94,6 +94,14 @@ if [ "$SO_LISTAS" -eq 0 ]; then
         log "AVISO: testes de VOD falharam (seguindo em frente)"
     fi
 
+    # ---------- 3b. Testar canais 24h de sitcoms ----------
+    log "Testando canais 24h de sitcoms (um por série)..."
+    if (cd "$ROOT/canais" && python3 sitcoms.py) >>"$LOG" 2>&1; then
+        log "Testes de sitcoms concluídos"
+    else
+        log "AVISO: testes de sitcoms falharam (seguindo em frente)"
+    fi
+
     # ---------- 4. Corrigir nomes malformados ----------
     log "Corrigindo nomes nos arquivos gerados..."
     if (cd "$ROOT" && python3 fixar-nomes.py) >>"$LOG" 2>&1; then
